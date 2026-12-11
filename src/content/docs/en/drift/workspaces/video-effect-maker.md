@@ -10,6 +10,8 @@ Use Video effect maker to build a video effect, a transition, or an animation fr
 
 **First time** under **Experience with video editing** hides it. **Working with AI agents** does not. See [Workspaces](./overview).
 
+![Forge graph with a tint node between video and output](../assets/forge-graph.avif)
+
 ## Layout
 
 Three columns. The middle and the right are each split top and bottom.

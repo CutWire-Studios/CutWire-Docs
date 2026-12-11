@@ -10,6 +10,8 @@ description: Start from the Video effect maker's tint graph, change the amount, 
 
 If the workspace is hidden, **Experience with video editing** is **First time**. Turn **Video effect maker** back on under **Settings → Personalize → Workspaces in the switcher**.
 
+![Forge graph with a tint node between video and output](../assets/forge-graph.avif)
+
 ## 1. Open the maker
 
 1. In the header, open **Studio** and choose **Video effect maker**. There is no `Alt+number`.
