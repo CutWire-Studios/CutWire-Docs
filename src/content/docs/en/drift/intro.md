@@ -36,19 +36,22 @@ Preview and export share one unified compositor, so what you see is 100% what yo
 ## Documentation Directory
 
 ### Step-by-Step Project Tutorials
-- **[1. Your First Edit from Scratch](./tutorials/first-edit)** — End-to-end beginner guide from fresh install to export.
-- **[2. Ingesting & Trimming with Source Lab](./tutorials/source-lab-trimming)** — JKL shuttle, subclips, scene detection, and stream-copy.
-- **[3. Creating a Viral Short or Reel](./tutorials/vertical-short-reel)** — 9:16 layout, Whisper auto-captions, kinetic text, and zoom cuts.
-- **[4. Dynamic Speed Ramping & Motion](./tutorials/speed-ramping-motion)** — Speed curve editor, optical slow-mo, and Bezier keyframing.
-- **[5. Audio Cleanup & Broadcast Mixing](./tutorials/audio-cleanup-mixing)** — Neural denoise, voiceover booth, EQ, compression, and LUFS mastering.
-- **[6. AI Cutouts & Compositing](./tutorials/ai-cutouts-compositing)** — SAM 2 & RVM subject isolation, brush fixes, and text-behind-subject.
-- **[7. Motion Tracking & Privacy Blur](./tutorials/motion-tracking-blur)** — Track moving faces/plates, one-click blur, and object pinning.
-- **[8. Cinematic Color Grading with Scopes](./tutorials/color-grading-scopes)** — Waveform, vectorscope, 3-way wheels, and `.cube` LUTs.
-- **[9. Multicam Editing & Mastering](./tutorials/multicam-mastering)** — Live multi-camera switching and master GPU rendering.
+- **[1. Your First Edit from Scratch](./tutorials/01-first-edit)** — End-to-end beginner guide from fresh install to export.
+- **[2. Ingesting & Trimming with Source Lab](./tutorials/02-source-lab-trimming)** — JKL shuttle, subclips, scene detection, and stream-copy.
+- **[3. Creating a Viral Short or Reel](./tutorials/03-vertical-short-reel)** — 9:16 layout, Whisper auto-captions, kinetic text, and zoom cuts.
+- **[4. Dynamic Speed Ramping & Motion](./tutorials/04-speed-ramping-motion)** — Speed curve editor, optical slow-mo, and Bezier keyframing.
+- **[5. Audio Cleanup & Broadcast Mixing](./tutorials/05-audio-cleanup-mixing)** — Neural denoise, voiceover booth, EQ, compression, and LUFS mastering.
+- **[6. AI Cutouts & Compositing](./tutorials/06-ai-cutouts-compositing)** — SAM 2 & RVM subject isolation, brush fixes, and text-behind-subject.
+- **[7. Motion Tracking & Privacy Blur](./tutorials/07-motion-tracking-blur)** — Track moving faces/plates, one-click blur, and object pinning.
+- **[8. Cinematic Color Grading with Scopes](./tutorials/08-color-grading-scopes)** — Waveform, vectorscope, 3-way wheels, and `.cube` LUTs.
+- **[9. Multicam Editing & Mastering](./tutorials/09-multicam-mastering)** — Live multi-camera switching and master GPU rendering.
+
+### Workspaces
+- **[Workspaces](./workspaces/overview)** — Header switcher, Everyday and Studio, `Alt+1`–`Alt+9`, previous and next, hiding workspaces, the portrait alternative, and the workspace designer.
 
 ### Core Reference
 - **[Getting started](./getting-started)** — Quick orientation guide.
-- **[The interface](./interface)** — Dedicated workspaces, search (`Ctrl+K`), and panels.
+- **[The interface](./interface)** — Header, search (`Ctrl+K`), and panels. Workspace layouts are under [Workspaces](./workspaces/overview).
 - **[Projects](./projects)** — Managing `.drift` project files and bundles.
 - **[Media library](./media-library)** — Ingestion, formats, and asset management.
 - **[Timeline](./timeline)** — Tracks, marquee selection, transform layers, and ripple trims.
