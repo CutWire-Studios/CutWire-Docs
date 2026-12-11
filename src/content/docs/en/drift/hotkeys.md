@@ -126,16 +126,18 @@ Drift is built for keyboard-driven velocity. Every keybinding can be rebound und
 
 | Shortcut | macOS | Action |
 |---|---|---|
-| `Alt+1` | `Opt+1` | **Edit Workspace** |
-| `Alt+2` | `Opt+2` | **Edit Portrait (Vertical) Workspace** |
-| `Alt+3` | `Opt+3` | **Source Lab Workspace** |
-| `Alt+4` | `Opt+4` | **Color & Scopes Workspace** |
-| `Alt+5` | `Opt+5` | **Masking & Tracking Workspace** |
-| `Alt+6` | `Opt+6` | **Keyframes & Curves Workspace** |
-| `Alt+7` | `Opt+7` | **Subtitles & Captions Workspace** |
-| `Alt+8` | `Opt+8` | **Audio Mixer Workspace** |
-| `Alt+9` | `Opt+9` | **Record Workspace** |
-| `Ctrl+Alt+Left` / `Right` | `Cmd+Opt+Left` / `Right` | **Previous / Next Workspace** |
+| `Alt+1` | `Opt+1` | **Edit** |
+| `Alt+2` | `Opt+2` | **Edit (Portrait)** |
+| `Alt+3` | `Opt+3` | **Source Lab** |
+| `Alt+4` | `Opt+4` | **Audio** |
+| `Alt+5` | `Opt+5` | **Record** |
+| `Alt+6` | `Opt+6` | **Subtitles** |
+| `Alt+7` | `Opt+7` | **AI** |
+| `Alt+8` | `Opt+8` | **Color** |
+| `Alt+9` | `Opt+9` | **Keyframes** |
+| `Ctrl+Alt+Left` / `Right` | `Cmd+Opt+Left` / `Right` | **Previous / Next workspace** |
 | `Ctrl+Shift+C` | `Cmd+Shift+C` | **Launch Multicam Window** |
 | `G` | `G` | **Toggle Composition Guides & Safe Zones** |
 | `Ctrl+=` / `Ctrl+-` | `Cmd+=` / `Cmd+-` | **Zoom Timeline In / Out** |
+
+`Alt+1` through `Alt+9` are the first nine workspaces in list order. Masking & Tracking, 3D, Procedural, Video effect maker, and Audio effect maker have no `Alt+number`. The macOS column is how the same chords display: Option for Alt, Command for Ctrl. See [Workspaces](./workspaces/overview).
