@@ -6,7 +6,7 @@ description: "Complete keyboard shortcut reference for Drift: editing tools, tim
 
 # Keyboard shortcuts & hotkeys
 
-Drift is built for keyboard-driven velocity. Every keybinding can be rebound under **Assets ➔ Shortcuts** or in **Settings ➔ Shortcuts**, complete with duplicate chord conflict prevention.
+Drift is built for keyboard-driven velocity. Every keybinding can be rebound under **Settings → Keyboard shortcuts**, or with `F1`.
 
 ![Shortcuts tab](./assets/shortcuts.avif)
 
@@ -51,8 +51,9 @@ Drift is built for keyboard-driven velocity. Every keybinding can be rebound und
 | `V` | `V` | **Select Tool** — default movement and selection |
 | `B` | `B` | **Blade Tool** — click any clip to slice it |
 | `S` | `S` | **Split at Playhead** |
-| `Q` | `Q` | **Ripple Trim Left** — deletes start of clip up to playhead and closes gap |
-| `W` | `W` | **Ripple Trim Right** — deletes from playhead to end of clip and closes gap |
+| `Q` | `Q` | **Trim start to playhead** — drops everything before the playhead. The gap closes only when ripple is on. |
+| `W` | `W` | **Trim end to playhead** — drops everything after the playhead. The gap closes only when ripple is on. |
+| `N` | `N` | **Toggle snapping** |
 | `Ctrl+M` | `Cmd+M` | **Merge Adjacent Slices** |
 | `Ctrl+Shift+L` | `Cmd+Shift+L` | **Link** video and audio pairs |
 | `Ctrl+Shift+U` | `Cmd+Shift+U` | **Unlink** video and audio pairs |
