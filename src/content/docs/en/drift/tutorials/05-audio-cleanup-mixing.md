@@ -30,14 +30,12 @@ If your recording suffers from computer fans, HVAC hum, traffic, or electrical h
 
 If you need to add narration or replace a botched line:
 
-1. In the editor header, switch the workspace to **Record** (or press **Alt+8**).
-2. The **Recorder Panel** opens:
-   - **Device**: Select your USB microphone or audio interface from the input dropdown.
-   - **Target Track**: Choose the audio track where the recording should land (e.g. `Audio 2`).
-3. Speak into your microphone and monitor the input meter. Ensure your loudest speaking volume peaks around `-6 dB` (safe green/yellow zone, avoiding the red clip region).
-4. Click the red **Record** button (or press `R`).
-5. A 3-2-1 countdown appears in the preview. Speak your line in sync with the video.
-6. Press **Space** to stop recording. The newly recorded audio clip instantly lands on your chosen track, aligned with the playhead.
+1. Switch to **Record** (`Alt+5`). See [Record](../workspaces/record).
+2. In **Recorder**, click the microphone name to choose the input. Watch the level meter. The status reads **READY**.
+3. Place the playhead where the line should start. **Start recording** uses the selected audio track, or creates one. There is no target-track menu on the recorder.
+4. Click **Start recording**. Playback starts if it was stopped. There is no countdown, and the default keymap does not use `R` for this.
+5. Click **Stop - finish recording and save to track**. **Pause recording** and **Cancel - discard recording** are available while you are recording.
+6. The clip is named **Voiceover** plus a number and starts at the playhead.
 
 ---
 
@@ -87,13 +85,9 @@ When background music plays beneath dialogue, it should automatically lower its 
 
 Before publishing, ensure your video isn't too quiet or distorting:
 
-1. In the editor header, switch the workspace to **Audio** (or press **Alt+7**).
+1. Switch to **Audio** (`Alt+4`). See [Audio](../workspaces/audio).
 2. The **Audio Mixer Panel** displays individual vertical channel faders for each track alongside the **Master Bus**.
 3. Press **Space** to play your entire edit from start to finish.
-4. Watch the **BS.1770 K-Weighted Loudness Meter** on the Master bus:
-   - For YouTube, Spotify, and TikTok: Aim for **-14 LUFS Integrated**.
-   - For Broadcast TV: Aim for **-23 LUFS (EBU R128)** or **-24 LUFS (ATSC A/85)**.
-   - **True Peak**: Ensure peaks never exceed `-1.0 dBTP` to prevent digital clipping when platforms transcode to lossy AAC/Opus.
-5. If your overall mix is too quiet, raise the Master fader; if it's too loud, add a **Utility Limiter** to the Master bus with ceiling set to `-1.0 dB`.
+4. Select a clip and click **Analyze** on the mixer. It reports loudness in LUFS and true peak in dBTP. **Normalize to** offers **-14 LUFS**, **-16 LUFS**, and **-23 LUFS**.
 
 Your video now boasts clear, pristine dialogue, balanced background music, and standard streaming loudness!
