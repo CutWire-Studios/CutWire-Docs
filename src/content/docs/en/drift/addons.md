@@ -42,7 +42,7 @@ Exact package names vary by release; install what the feature you want asks for.
 | Extra fonts | Font addons |
 | Stickers | Sticker packs |
 | Auto captions | Whisper model + AI engine |
-| Cut out subject | Cutout model (~190 MB) + AI engine |
+| Remove background | People cutout (~20 MB) or click-to-pick cutout (~190 MB), plus an AI engine |
 | Face effects | Face model + AI engine |
 | Remove noise | DeepFilter + AI engine |
 
