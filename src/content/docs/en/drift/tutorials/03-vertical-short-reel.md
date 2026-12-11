@@ -29,8 +29,8 @@ Short-form videos require zero pauses between sentences:
 2. Press **Space** to play. Keep your fingers over **Q**, **W**, and **S**:
    - As soon as the speaker finishes a sentence, pause and press **S** to cut.
    - Scrub forward past the silence or breath until the very first syllable of the next word.
-   - Press **Q** (Ripple Trim Left).
-3. The silence is removed and the subsequent sentence snaps forward seamlessly. Repeat this across the clip to create a rapid, energetic spoken narrative.
+   - With **Ripple** on, press **Q** (Trim start to playhead).
+3. The silence is removed and the following sentence closes up. Repeat this across the clip.
 
 ---
 
