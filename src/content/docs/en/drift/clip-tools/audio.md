@@ -52,19 +52,18 @@ Eliminate background fan noise, air conditioner hum, traffic, and room reflectio
 
 Record live studio narration directly into your project:
 
-1. Switch to the **Record Workspace** (**Alt+9**) or open the **Recorder Panel**.
-2. **Device**: Choose your microphone or audio interface from the dropdown list.
-3. **Target Track**: Select which audio track will receive the recording (e.g. `Audio 2`).
-4. Monitor the live input meter: ensure your normal speaking volume averages `-12 dB` and peaks at `-6 dB` (green/yellow zone).
-5. Click **Record** (or press `R`).
-6. A visual 3-2-1 countdown appears in the preview. Speak your narration in sync with the video.
-7. Press **Space** to stop. The audio clip appears on your chosen track immediately.
+1. Switch to **Record** (`Alt+5`). The panels are described on [Record](../workspaces/record).
+2. In **Recorder**, click the microphone name to choose the input. There is a level meter and a gain control. The status reads **READY**.
+3. **Start recording** uses the selected audio track. If the selection is not an audio track, Drift uses or creates one. There is no separate target-track menu on the recorder, and the default keymap does not bind this to `R`.
+4. Click **Start recording**. If playback is stopped, it starts. The status reads **REC**. There is no countdown.
+5. Click **Stop - finish recording and save to track**. While recording you can also **Pause recording** or **Cancel - discard recording**.
+6. The new clip is named **Voiceover** plus a number, starting at the playhead. A take shorter than a fifth of a second is discarded.
 
 ---
 
 ## Multi-Track Audio Mixer Panel
 
-Switch to the **Audio Workspace** (**Alt+8**) to open the mixing console:
+Switch to **Audio** (`Alt+4`) to open the mixer beside the preview. The layout is on [Audio](../workspaces/audio).
 
 - **Per-Track Faders**: Individual vertical motorized-style faders for every video and audio track on your timeline.
 - **Mute (`M`) & Solo (`S`)**: Isolate a single track to diagnose clicks or balance dialogue against music.
