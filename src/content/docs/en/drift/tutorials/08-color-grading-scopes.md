@@ -12,11 +12,8 @@ Color grading sets the mood, time of day, and emotional tone of your video. In t
 
 ## 1. Open the Color Workspace
 
-1. In the editor header, click the **Workspace** switcher and select **Color** (or press **Alt+4**).
-2. The interface shifts into a color grading suite:
-   - **Scopes Panel (Left)**: Live signal analysis (Waveform, Vectorscope, Histogram, Parade).
-   - **Preview Viewport (Center)**: Clean frame display with split-screen comparison mode.
-   - **Color & Looks Panels (Right)**: Detailed grading controls, 3-way wheels, curves, and LUT catalog.
+1. In the header, choose **Color** under **Everyday**, or press **Alt+8**. See [Color](../workspaces/color).
+2. The top row is **Looks**, **Preview**, and **Scopes**. Under that, **Color** and **Effects · Inspector** share a tab (Color in front) beside the **Timeline**.
 
 ---
 
