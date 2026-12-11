@@ -10,6 +10,8 @@ A title starts as a text clip in **Edit**. **3D text** extrudes it and makes it 
 
 If **3D** is missing from the header, **Experience with video editing** is probably **First time**, which hides Studio workspaces. Turn **3D** back on under **Settings → Personalize → Workspaces in the switcher**. See [Workspaces](../workspaces/overview) and [3D](../workspaces/3d).
 
+![3D viewport with the clip plane and the axis gizmo](../assets/viewport-3d.avif)
+
 ## 1. Add the text
 
 1. Stay on **Edit** (`Alt+1`).
