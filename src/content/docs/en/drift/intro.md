@@ -26,8 +26,8 @@ Preview and export share one unified compositor, so what you see is 100% what yo
 - **AI Cutouts & Masks** — Isolate people and objects without a green screen via SAM 2 and RVM, complete with per-frame brush touchups.
 - **Local AI Captions** — Offline Whisper speech-to-text with viral 1-word and 2-word Shorts pacing, cue styling, and `.srt`/`.vtt` export.
 - **Kinetic Typography & Motion Graphics** — Multi-layer shading stacks, animated gradient sweeps, After Effects-style text animators, Lottie, and 3D models.
-- **Audio Workstation** — AI neural denoise, studio voiceover recording, 10-band EQ, compression, and BS.1770 broadcast loudness metering.
-- **50+ GPU Effects & Transitions** — Built-in film grain, chromatic aberration, bloom glow, depth lighting, face tracking, and 25+ dynamic wipes.
+- **Audio Workstation** — AI neural denoise, studio voiceover recording, 3-band EQ, compression, and BS.1770 loudness metering.
+- **76 GPU Effects & 28 Transitions** — Built-in film grain, chromatic aberration, bloom and glow, depth lighting, face tracking, wipes, dissolves, and other transitions.
 - **Multicam Editing** — Synchronize multi-angle shoots and switch camera cuts live during playback (`Ctrl+Shift+C`).
 - **Hardware GPU Acceleration** — Fast exports via NVENC, Intel QuickSync, VA-API, and Apple VideoToolbox.
 
