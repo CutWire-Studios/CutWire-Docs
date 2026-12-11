@@ -44,7 +44,7 @@ Drift opens the default **Edit** workspace with four primary panels:
 3. Your imported clips appear in the bin as thumbnail cards showing clip duration and format.
 
 > [!TIP]
-> You can create folders in your bin to separate A-Roll (talking head), B-Roll (cutaways), and Music by right-clicking empty space in the Media tab and selecting **New folder**.
+> You can create folders in your bin to separate A-Roll (talking head), B-Roll (cutaways), and Music by clicking **New Folder** in the Media tab.
 
 ---
 
@@ -67,10 +67,10 @@ Removing awkward pauses, false starts, and mistakes is fast using Drift's cut ke
 3. Scrub past the mistake to where the good take resumes, and press **S** again.
 4. Switch back to the Select tool (**V**), click the unwanted middle segment, and press **Delete**.
 
-### Method B: Ripple Trim (Fastest)
-Instead of splitting twice and deleting, use Drift's one-touch ripple trims:
-- **Q (Ripple Trim Left)**: Trims the clip from its beginning up to the playhead and automatically pulls all subsequent clips to the left, closing the gap.
-- **W (Ripple Trim Right)**: Trims the clip from the playhead to its end and closes the gap.
+### Method B: Trim to the playhead (Fastest)
+Turn on **Ripple** in the timeline toolbar, then:
+- **Q (Trim start to playhead)**: Drops everything before the playhead and closes the gap.
+- **W (Trim end to playhead)**: Drops everything after the playhead and closes the gap.
 
 ```
 Before Q: [ Bad take | Playhead | Good speech .............. ]
@@ -98,7 +98,7 @@ Because `Track 2` sits above `Track 1`, the preview displays the B-roll footage 
 4. Look at the **Properties panel** on the right side of the screen and switch to the **Audio** tab (speaker icon).
 5. Lower the **Volume** slider from `1.00` down to `0.15` – `0.20` so the music sits gently under the dialogue.
 6. To fade the music out smoothly at the end:
-   - In the **Speed & Fade** tab (or Audio inspector), adjust **Fade out** to `2.0 s`.
+   - On the **Animation** tab, set **Fade out**.
 
 ---
 
@@ -107,7 +107,7 @@ Because `Track 2` sits above `Track 1`, the preview displays the B-roll footage 
 1. Look at the top-right header and click the **Export** button (or press **Ctrl+E** / `Cmd+E`).
 2. The **Export Dialog** opens:
    - **Mode**: Ensure **Video** is selected.
-   - **Resolution / Downscale**: Keep **Original (1080p)**.
+   - **Downscale**: Keep **Same as project**.
    - **Frame rate**: Defaults to your project's frame rate (e.g., `30 fps` or `60 fps`).
 3. (Optional) Expand **Advanced** if you want to verify that hardware GPU encoding is active (such as NVENC, QuickSync, or VA-API).
 4. Click **Export**, choose where to save your `.mp4` file, and name it.
