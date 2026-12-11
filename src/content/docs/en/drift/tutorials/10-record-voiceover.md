@@ -8,6 +8,8 @@ description: Record narration in the Record workspace while a script scrolls, th
 
 This walk uses the **Record** workspace: a script in the teleprompter, a take from the recorder, and the clip landing on the timeline. Mixing and loudness are in [Audio cleanup](./05-audio-cleanup-mixing).
 
+![Recorder panel, ready to take a voiceover](../assets/recorder.avif)
+
 ## 1. Open Record
 
 1. In the header, choose **Record** under **Everyday**, or press `Alt+5`.

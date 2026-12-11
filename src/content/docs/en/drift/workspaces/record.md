@@ -10,6 +10,8 @@ Use Record to capture narration while the timeline plays. Shortcut: `Alt+5`. It 
 
 The default keymap does not put this on a single key. Use the record button in the **Recorder** panel.
 
+![Recorder panel, ready to take a voiceover](../assets/recorder.avif)
+
 ## Layout
 
 The top is about 60 percent of the window. The bottom is the rest.
