@@ -16,11 +16,14 @@ Working with hours of raw footage directly on the timeline clutters your project
 2. Alternatively, double-click any video or audio asset in your **Media** library bin.
 
 The interface organizes into a professional logging and mastering suite:
-- **Sources Bin (Left)**: Imported media assets and subclips.
-- **Source Viewer (Center-Top)**: Frame-accurate player with timecode entry and zoom.
-- **Trim Strip (Center-Bottom)**: Dual-layer trim strip (overview timeline on top, zoomed filmstrip and waveform below).
-- **Ranges & Markers (Bottom-Left)**: Tagged subclips, favorites, and scene cuts.
-- **Process & Output (Right)**: Normalization, stabilization, upscaling, and stream-copy export.
+
+The panels are arranged like this. The full layout is on [Source Lab](../workspaces/source-lab).
+
+- **Sources** (top left).
+- **Source Lab Viewer** (top center).
+- **Process** and **Output** (top right, tabs). **Process** is in front.
+- **Source Lab Trim** (bottom, the wider part).
+- **Ranges & Markers** (bottom right, not under Sources).
 
 ---
 
