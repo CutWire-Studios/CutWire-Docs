@@ -10,13 +10,15 @@ Color grading establishes the emotional atmosphere and visual continuity of your
 
 ---
 
-## 1. The Color Workspace Layout (`Alt+4`)
+## 1. The Color Workspace Layout (`Alt+8`)
 
-Switch to the **Color Workspace** (**Alt+4** or header switcher) to open the side-by-side grading suite:
-- **Scopes Panel (Left)**: Real-time signal analysis (Histogram, Waveform, RGB Parade, Vectorscope).
-- **Preview Viewport (Center)**: Full-resolution preview with split-screen A/B comparison.
-- **Color Panel (Right)**: Basic tonal sliders, 3-way color wheels, curves, and HSL controls.
-- **Looks Panel (Right Tab)**: Catalog of cinematic looks, user `.cube` LUTs, and intensity sliders.
+Switch to **Color** with `Alt+8`, or choose it under **Everyday** in the header. The layout is looks, preview, and scopes on the top row, then the color controls and the timeline underneath. Details: [Color](../workspaces/color).
+
+- **Looks** (top left): the look browser, including `.cube` import.
+- **Preview** (top center).
+- **Scopes** (top right): **All**, **Histogram**, **Waveform**, **Parade**, and **Vectorscope**. **All** shows histogram, waveform, and vectorscope together.
+- **Color** and **Effects · Inspector** (bottom left, tabs, Color in front): **Basic**, **Wheels**, **Curves**, **HSL**, and **Finishing**.
+- **Timeline** (bottom right).
 
 ---
 
