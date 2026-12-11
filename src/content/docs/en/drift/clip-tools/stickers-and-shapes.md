@@ -54,11 +54,11 @@ Import high-end vector animations created in Adobe After Effects or Figma:
 
 ---
 
-## 4. 3D Model Compositing (`.gltf`, `.glb`, `.obj`)
+## 4. 3D Model Compositing (`.glb`)
 
 Drift includes a native 3D viewport engine for real-time 3D asset compositing:
 
-1. Import any 3D asset in standard `.glb`, `.gltf`, or `.obj` format into your Media tab.
+1. Import a `.glb` model into the Media tab. A `.gltf` or `.obj` file is not imported as a model.
 2. Drag the 3D model onto the timeline.
 3. In **Properties ➔ 3D Model**:
    - Rotate the model across Pitch, Yaw, and Roll axes.
