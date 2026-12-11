@@ -20,15 +20,16 @@ Before inspecting properties, shape your clips quickly using timeline keyboard c
 |---|---|---|
 | **Select Tool** | `V` | Standard pointer for selecting and moving clips. |
 | **Split / Blade** | `S` (or `B`) | Slices the clip at the exact playhead position. |
-| **Ripple Trim Left** | `Q` | Deletes the start of the clip up to the playhead and ripples all following clips left to close the gap. |
-| **Ripple Trim Right** | `W` | Deletes from the playhead to the end of the clip and closes the gap. |
+| **Trim start to playhead** | `Q` | Drops everything before the playhead. Following clips close up only when ripple is on. |
+| **Trim end to playhead** | `W` | Drops everything after the playhead. Following clips close up only when ripple is on. |
 | **Merge Clips** | `Ctrl+M` | Combines adjacent split segments back into a single continuous clip. |
 | **Nudge Frame** | `Alt+Left` / `Alt+Right` | Shifts the selected clip backward or forward by exactly 1 frame. |
 | **Next / Previous Cut** | `Alt+Down` / `Alt+Up` | Jumps the playhead directly to the next or previous edit cut point. |
 | **Link / Unlink Audio** | `Ctrl+Shift+L` / `Ctrl+Shift+U` | Groups or ungroups video and audio streams so they move together or independently. |
 | **Separate Audio** | `Ctrl+Shift+S` | Pulls the audio track out of a video clip onto its own standalone audio track. |
 | **Duplicate** | `Ctrl+D` | Duplicates selected clips. |
-| **Copy / Paste Attributes** | `Ctrl+Alt+C` / `Ctrl+Shift+V` | Copies specific transforms, effects, or volume settings and pastes them onto other clips. |
+| **Copy effects / Paste effects** | `Ctrl+Alt+C` / `Ctrl+Shift+V` | Copies the effect stack and pastes it onto other clips. |
+| **Paste attributes** | `Ctrl+Alt+V` | Opens **Paste Attributes** so you can choose what to transfer. |
 
 ---
 
@@ -41,19 +42,21 @@ Before inspecting properties, shape your clips quickly using timeline keyboard c
 | **Text** | Type | Text & Titles | Typography, multi-layer shading stack (fills, strokes, shadows, glows, extrusions), gradient sweeps, animation presets. |
 | **Shape** | Shapes | Shapes | Vector path geometry, fill/stroke styling, corner roundness, animated dash offsets. |
 | **Motion** | Layers | Lottie / Vector | Vector playback progress, looping, frame rate, vector recoloring. |
-| **3D Model** | Box | `.gltf` / `.obj` | 3D lighting, rotation, camera projection, scale, material textures. |
-| **PDF** | FileText | Vector PDFs | Page selection, multi-page layout (column, row, grid), keyframable scroll and zoom. |
-| **Subtitles** | Captions | Subtitle cues | Cue text, start/end timestamps, cue split/merge, global font styling. |
+| **3D Model** | Box | `.glb` | 3D lighting, rotation, camera projection, scale, material textures. |
+| **PDF** | FileText | Vector PDFs | Pages, layout (**Column**, **Row**, or **Grid**), **Scroll X**, **Scroll Y**, and **Zoom**. |
+| **Procedural** | Box | Procedural clips | Adjust the generated visual. |
+| **Generator** | Asterism | Generators | Adjust the generated picture. |
+| **Subtitles** | Captions | Subtitle cues | Edit caption lines and their timing. |
+| **Captions** | Sparkles | Subtitle cues | Pick an animated caption style. |
 | **Camera** | Video | 3D Scenes | 3D camera pan, tilt, roll, and focal depth. |
 | **Stabilization** | LocateFixed | Video clips | Handheld camera shake removal and gyro smoothing. |
 | **Animation** | Sparkles | Visual clips | Preset In/Out/Loop entrance and exit animations (Pop, Bounce, Fade, Slide). |
-| **Audio** | Volume | Audible clips | Volume slider, Left/Right pan, pitch shift, fade shapes, and AI neural denoise. |
+| **Audio** | Volume | Audible clips | Volume, pan, and noise removal. Fades are on the Animation tab. |
 | **Speed** | Gauge | Retimable clips | Constant speed multipliers, speed curve velocity presets, custom Bezier graphs, freeze frames. |
 | **Blending** | Blend | Visual clips | Blend modes: Normal, Multiply, Screen, Overlay, Add, Darken, Lighten, Color Dodge. |
-| **Masks** | Mask | Visual clips | Geometric masks, Polygon tool (`P`), AI cutout (SAM 2 / RVM), brush fixes, and one-click "Blur this area". |
-| **Tracking** | Crosshair | Visual clips | Optical point and planar tracking, confidence strip, and object follow. |
-| **Effects** | Wand | Visual clips | 50+ GPU shader effects, AI depth effects, face filters, parameter keyframing. |
-| **Audio FX** | AudioLines | Audio clips | Parametric EQ, Compressor, Noise Gate, Limiter, Reverb, Pitch, Voice Changers. |
+| **Masks** | Mask | Visual clips | Geometric masks, polygon tool (`P`), AI cutout (SAM 2 / RVM), brush fixes, and **Blur this area**. |
+| **Effects** | Wand | Visual clips | 76 GPU effects, depth effects, face filters, and parameter keyframing. |
+| **Audio FX** | AudioLines | Audio effect adjustments | EQ, Compressor, Noise Gate, Limiter, Reverb, and voice changers. |
 | **Transition** | ChevronsRight | Cut overlaps | Transition type, duration, ease curve, and direction. |
 
 ---
@@ -63,13 +66,13 @@ Before inspecting properties, shape your clips quickly using timeline keyboard c
 When you dial in the perfect look, color grade, or audio cleanup on one clip, you do not need to repeat the steps across your timeline:
 
 1. Select the configured clip and press **Ctrl+Alt+C** (`Cmd+Alt+C`).
-2. Select one or more target clips across any track.
-3. Press **Ctrl+Shift+V** (`Cmd+Shift+V`) to open the **Paste Attributes** dialog.
-4. Check the specific properties you wish to transfer:
-   - Video Transform (Position, Scale, Rotation)
-   - Video Effects Stack
-   - Color Grade & LUT
-   - Masks & Trackers
-   - Audio Volume & Equalizer
-   - Speed Curves & Retiming
-5. Click **Paste**. Drift updates all selected clips simultaneously.
+2. Select one or more target clips.
+3. Press **Ctrl+Alt+V** (`Cmd+Alt+V`) to open **Paste Attributes**. **Ctrl+Shift+V** pastes effects directly, with no dialog.
+4. Check what to transfer:
+   - **Transform (motion, position, scale, opacity)**
+   - **Speed / Retime**
+   - **Video Effects**
+   - **Volume & Fades**
+   - **Audio Effects**
+   - **Transitions**, when the source clip has any
+5. Click **Paste**.
