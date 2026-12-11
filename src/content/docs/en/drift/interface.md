@@ -103,8 +103,8 @@ Shows deep controls for whatever item is selected on the timeline:
 
 The multi-track timeline supports unlimited video, audio, adjustment, and subtitle tracks:
 
-- **Tools**: Select (`V`), Blade / Split (`B` / `S`), Ripple Trim Left (`Q`), Ripple Trim Right (`W`).
-- **Snapping & Ripple**: Magnetic clip alignment and automated gap closing.
+- **Tools**: Select (`V`), Cut (`B`), Split (`S`), Trim start to playhead (`Q`), Trim end to playhead (`W`). `Q` and `W` close the gap only when ripple is on.
+- **Snapping** (`N`) and **Ripple**: clip edges stick, and gaps close while ripple is on.
 - **Transform Layers**: Bracketed track headers that transform multiple tracks simultaneously.
 - **Marquee Selection**: Drag on empty space to box-select multiple clips.
 - **Markers & In/Out**: Timeline bookmarks (`M`) and export render bounds (`I` / `O`).
