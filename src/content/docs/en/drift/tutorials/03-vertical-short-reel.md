@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "3. Creating a Viral Short or Reel with Auto-Captions"
-description: "Produce a high-retention 9:16 TikTok, Reel, or YouTube Short using Drift's portrait workspace, AI Whisper auto-captions, kinetic typography, and punch-in zooms."
+description: "Produce a high-retention 9:16 TikTok, Reel, or YouTube Short on a 9:16 canvas, AI Whisper auto-captions, kinetic typography, and punch-in zooms."
 ---
 
 # Creating a Viral Short or Reel with Auto-Captions
@@ -17,10 +17,7 @@ Short-form platforms (TikTok, Instagram Reels, YouTube Shorts) demand tight paci
    - Select **TikTok** ➔ **TikTok (9:16)** or **Instagram** ➔ **IG Reel (9:16)**.
    - Choose **1080p** (1080 × 1920 pixels).
    - Click **Continue**.
-3. In the top editor header, switch the workspace to **Edit Portrait**.
-
-> [!NOTE]
-> The **Edit Portrait** workspace prioritizes vertical screen space, providing a tall, central preview display alongside a compact timeline.
+3. The canvas size is what makes the picture 9:16. **Edit (Portrait)** (`Alt+2`) only rearranges panels: preview on the right, and assets, properties, and the timeline stacked on the left. You can switch to it from **Everyday**, or leave **Edit** active. With **Workspace orientation** on **Auto**, a canvas taller than it is wide already shows that arrangement while the header chip still says **Edit**. See [Edit (Portrait)](../workspaces/edit-portrait).
 
 ---
 
