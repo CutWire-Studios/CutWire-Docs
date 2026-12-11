@@ -8,6 +8,8 @@ description: "Complete guide to Drift's Source Lab: frame-accurate JKL shuttle, 
 
 Working with hours of raw footage directly on the timeline clutters your project. **Source Lab** is Drift's dedicated source viewer and pre-processing suite designed to review, log, stabilize, normalize, and subclip raw assets before editing.
 
+![Sources list in Source Lab](../assets/tutorial-02-bin.avif)
+
 ---
 
 ## 1. Opening Source Lab (`Alt+3`)

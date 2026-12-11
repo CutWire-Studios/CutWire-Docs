@@ -10,6 +10,8 @@ Use Source Lab to review a source clip, mark ranges, and prepare it before you e
 
 The logging steps live in [Source Lab](../clip-tools/source-lab).
 
+![Sources list in Source Lab](../assets/tutorial-02-bin.avif)
+
 ## Layout
 
 The top is about three fifths of the window. The bottom is the rest.
