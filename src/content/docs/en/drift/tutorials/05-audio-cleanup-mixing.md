@@ -43,20 +43,10 @@ If you need to add narration or replace a botched line:
 
 To give your voice that rich, punchy "radio/podcast" clarity:
 
-1. Select your dialogue clip and go to the **Properties panel** ➔ **Audio FX** tab (`adj:audioEffects`).
-2. Click **Add Effect** and choose **Utility EQ** (Parametric Equalizer):
-   - **High-Pass Filter (Low Cut)**: Set to `80 Hz` to eliminate boomy desk thumps and wind rumble.
-   - **Mid Cut**: Drop `300 Hz` – `400 Hz` by `-2 dB` to remove "muddy" boxy room resonances.
-   - **High Boost**: Boost `3.5 kHz` – `5 kHz` by `+2.5 dB` for crisp vocal presence and air.
-3. Click **Add Effect** again and choose **Utility Compressor**:
-   - **Threshold**: Set to `-18 dB`.
-   - **Ratio**: Set to `3:1` or `4:1`.
-   - **Attack**: `15 ms`.
-   - **Release**: `100 ms`.
-   - **Makeup Gain**: `+3 dB`.
-   
-   The compressor tames sudden loud shouts while lifting quiet whispers, creating a steady, consistent vocal delivery.
-4. If the speaker has harsh "s" or "t" sounds, add the **Utility De-Esser** and set the frequency around `6.5 kHz` to soften harsh sibilance.
+1. Select the dialogue clip and open **Properties → Audio FX**.
+2. Apply **EQ** from **Assets → Audio FX**. It has **Low**, **Mid**, and **High**.
+3. Apply **Compressor**. Its controls are **Threshold (dB)**, **Ratio**, **Attack (ms)**, **Release (ms)**, and **Makeup Gain**.
+4. For harsh "s" sounds, apply **De-esser**. Its controls are **Intensity**, **Max Reduction**, and **Frequency**.
 
 ---
 
