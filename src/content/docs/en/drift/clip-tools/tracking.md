@@ -40,7 +40,7 @@ Drift provides dedicated hotkeys for tracking:
 
 To attach a mask to a moving object:
 
-1. Open the **Masking & Tracking Workspace** (**Alt+5**) or select a clip and open **Properties ➔ Masks**.
+1. Open **Masking & Tracking** from **Everyday** in the header. It has no `Alt+number`. The layout is on [Masking & Tracking](../workspaces/masking-and-tracking). Or select a clip and open **Properties ➔ Masks**.
 2. Create or select a mask (Rectangle, Circle, Polygon, or AI cutout).
 3. In the mask row details, you will see the **Track back**, **Track both ways**, and **Track forward** buttons.
 4. Click **Track forward** (or press **Ctrl+T**).
