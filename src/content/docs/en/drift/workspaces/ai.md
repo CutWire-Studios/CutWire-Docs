@@ -10,6 +10,8 @@ Use AI when an assistant on this computer is editing the project and you want it
 
 **First time** under **Experience with video editing** hides it, and so does **None** under **Working with AI agents**. Turn it back on from **Workspaces in the switcher**. See [Workspaces](./overview).
 
+![Agent log while agent access is off](../assets/agent-log.avif)
+
 ## Layout
 
 The left side is about two thirds of the window. The right side is the rest.
