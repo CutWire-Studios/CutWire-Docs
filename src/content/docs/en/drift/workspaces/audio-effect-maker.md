@@ -10,6 +10,8 @@ Use Audio effect maker to build an audio effect from pedals, splits, and modulat
 
 **First time** under **Experience with video editing** hides it. **Working with AI agents** does not. See [Workspaces](./overview).
 
+![Audio effect rack with filter, delay, and an LFO](../assets/audio-forge-graph.avif)
+
 ## Layout
 
 Three columns, matching Video effect maker. The inspector takes more of the right column than the preview does.
