@@ -32,17 +32,17 @@ Layer Stack Breakdown:
 
 1. Click the top clip on `Track 3` to select it.
 2. In the **Properties panel** on the right, switch to the **Masks** tab (mask icon).
-3. Click the **Cut out subject** button (or press **A** to activate the AI mask tool).
-4. The **Cut out subject** dialog appears. Choose the appropriate AI backend:
+3. Click **Remove background**. While masking, **A** is the AI object mask tool.
+4. The **Remove background** window opens. **Cut out** lists the models you have installed:
 
 | Backend | Engine | Best For |
 |---|---|---|
 | **People (automatic)** | RVM (Robust Video Matting) | Human presenters, dancers, vloggers. Runs automatically with zero manual rotoscoping. |
 | **Anything (click to pick)** | SAM 2 (Segment Anything) | Vehicles, products, animals, or complex objects. Click the object in the preview to select it. |
 
-5. Under Quality variant, choose **Best quality (ResNet50)** for fine hair detail and clean silhouettes, or **Fast** for rapid playback on laptops.
-6. Click **Apply**.
-7. Drift processes the video stream. In the preview, the background of `Track 3` vanishes, leaving only the cleanly isolated subject.
+5. For **People (automatic)**, **Quality** is **Best quality (slower)** or **Fast**. Click-to-pick has no quality list: **Left-click** marks the subject and **right-click** marks what to exclude.
+6. Click **Remove background**.
+7. The cutout is a mask layer under the clip. **Invert** in Masks keeps the subject and hides the rest, so the background of `Track 3` drops out.
 
 ---
 
@@ -51,13 +51,13 @@ Layer Stack Breakdown:
 While AI segmentation is powerful, fast motion or motion blur can occasionally clip a stray finger or earphone. Drift lets you paint surgical, frame-specific corrections:
 
 1. Scrub the playhead to the frame where an edge artifact appears.
-2. In the preview toolbar, click the **Mask Brush** tool.
+2. Choose the **Brush** tool (`B`) while masking.
 3. Use keyboard shortcuts to control the brush:
    - **[** (Left bracket): Decrease brush radius.
    - **]** (Right bracket): Increase brush radius.
    - **X**: Toggle between **Paint to Add** (green) and **Paint to Erase** (red).
 4. Click and paint over the clipped area in the preview. The missing pixels are immediately restored to the matte for that specific frame.
-5. If you make a mistake, click the **Clear fix** button in the Masks inspector to restore the AI's default prediction.
+5. **Clear fix on this frame** restores that frame.
 
 ---
 
@@ -81,20 +81,14 @@ Because `Track 3` (the cutout) renders on top of `Track 2` (the text), the lette
 To give the composite high-production polish:
 
 1. Select the cutout clip on `Track 3`.
-2. In the Properties panel, go to **Effects** and click **Add Effect**.
-3. Choose **Edge Neon** (or **Stylize Outline**):
-   - Set **Color** to an electric cyan (`#00FFFF`) or hot pink (`#FF007F`).
-   - Set **Width** to `4 px`.
-   - Set **Glow Intensity** to `0.6`.
-   
-   A futuristic cyberpunk outline now hugs the silhouette of the subject.
-4. Add a **Drop Shadow** effect to cast a natural shadow from the subject onto the background text on `Track 2`, creating tangible physical depth.
+2. Open **Effects** and apply **Outline** from the Effects assets tab. It needs a mask.
+3. Set **Colour** and **Width**. **Outline** also has **Drop shadow** and **Outer glow**.
 
 ---
 
 ## 6. Alternative: Neural Depth Occlusion
 
 Drift also features built-in 3D depth maps that do not require duplicating tracks:
-1. Apply the **Depth Occlude** (`depth.occlude`) effect to any clip.
+1. Apply **Behind Subject** to a clip.
 2. Drift estimates the Z-depth (distance from camera) for every pixel.
 3. Any graphic, 3D model, or text layer assigned to the same depth plane will automatically pass behind closer objects and foreground people based on spatial distance!
