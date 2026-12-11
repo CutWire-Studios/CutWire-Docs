@@ -65,12 +65,8 @@ If the mask wanders off target during a sudden camera whip:
 Once the mask tracks the subject, censoring it takes a single click:
 
 1. In the mask row inside the Properties panel, look for the action buttons at the bottom of the section.
-2. Click **Blur this area** or **Pixelate this area**.
-3. Drift automatically executes three complex compositing steps in one instant:
-   - Creates a linked **Adjustment Layer** over the clip.
-   - Assigns a Gaussian Blur or Mosaic Pixelate shader to the layer.
-   - Transfers the mask shape and all associated tracker motion paths onto the adjustment layer.
-4. Adjust the **Blur Radius** or **Pixel Size** slider to your preferred censorship density.
+2. Click **Blur this area** and choose **Blur** or **Pixelate**.
+3. Drift reports **Blur added on an adjustment layer. Adjust the amount in the Effects tab.** **Blur** is **Gaussian Blur (GPU)** (**Blur Amount**). **Pixelate** uses **Block width** and **Block height**.
 
 The blurred patch now follows the subject flawlessly throughout the shot.
 
