@@ -14,8 +14,8 @@ In this tutorial, you will track moving objects, apply a one-click privacy blur,
 
 ## 1. Open the Masking & Tracking Workspace
 
-1. In the top editor header, click the **Workspace** switcher and select **Masking & Tracking** (or press **Alt+5**).
-2. Drift displays the **Tracking Panel** on the left and the **Masking Inspector** on the right, flanking the central preview viewport.
+1. In the header, open **Everyday** and choose **Masking & Tracking**. It has no `Alt+number`. See [Masking & Tracking](../workspaces/masking-and-tracking).
+2. **Assets** (Media tab) is on the left, **Preview** is in the center, and the right side is **Masking** (with **Effects · Inspector** behind it) above **Tracking**. The **Timeline** is along the bottom.
 
 ---
 
