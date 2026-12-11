@@ -29,8 +29,8 @@ When filming podcasts, live events, musical performances, or sit-down interviews
 ## 2. Launch the Multicam Editor
 
 1. Highlight the stacked clips across the tracks.
-2. In the top menu, choose **Tools ➔ Multicam**, or press **Ctrl+Shift+C** (`Cmd+Shift+C` on macOS).
-3. The **Multicam Window** opens over the editor:
+2. Choose **Multicam…** from the header **Video** menu, or press **Ctrl+Shift+C** (`Cmd+Shift+C` on macOS).
+3. The **Multicam** window opens:
    - The main viewer subdivides into a synchronized multi-angle monitor displaying Camera A, Camera B, and Camera C running simultaneously.
    - The active camera angle is outlined with a bold colored border.
 
@@ -55,8 +55,8 @@ Just like a live broadcast director, you can switch angles as the dialogue unfol
 Once you finish switching the scene:
 
 1. Look at the action buttons at the bottom of the Multicam window:
-   - **Save combined**: Flattens the entire multi-camera performance into a single, clean sequence on `Track 1`, automatically trimming and stitching the selected camera sections.
-   - **Save as separate tracks**: Keeps all tracks intact, blading the non-active segments so you can manually fine-tune cuts and roll edits later.
+   - **Save combined**: Writes the switched shots onto the topmost angle and removes the other angles' clips.
+   - **Save as separate tracks**: Writes each angle's used slices back onto that angle's track.
 2. Click **Save combined**.
 3. Your timeline updates instantly with the finished multi-angle sequence.
 
@@ -96,7 +96,7 @@ Look for the green label: **Hardware-accelerated export**. Drift leverages your 
 
 ### Exporting Transparent Alpha Channels
 If you built an animated title, lower third, or sticker overlay and want to export it with a transparent background:
-1. In the project canvas settings, set the canvas background to **Transparent (Checkerboard)**.
-2. In the Export dialog, choose **ProRes 4444** or **WebM (VP9 with Alpha)**.
-3. Check **Preserve alpha channel**.
+1. Set the project background to **Transparent** under **Settings → Preview**.
+2. In the Export dialog, under **Advanced**, choose **ProRes 4444** or **VP9 (alpha)**.
+3. The dialog says **Keeps a transparent canvas. Set the project background to Transparent so holes stay empty.**
 4. Click **Export**. The rendered video file can now be dropped over footage in any video editor with complete background transparency!
