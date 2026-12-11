@@ -10,6 +10,8 @@ Edit is the workspace Drift opens on. Use it to import media, cut on the timelin
 
 It is the one workspace you cannot hide. See [Workspaces](./overview) for the switcher, and [The interface](../interface) for what the four panels do day to day.
 
+![Edit workspace with the sunset clip in the preview](../assets/main-window.avif)
+
 ## Layout
 
 The window is split in half, top and bottom.
