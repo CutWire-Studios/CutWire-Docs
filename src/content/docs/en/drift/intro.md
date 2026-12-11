@@ -45,6 +45,11 @@ Preview and export share one unified compositor, so what you see is 100% what yo
 - **[7. Motion Tracking & Privacy Blur](./tutorials/07-motion-tracking-blur)** — Track moving faces/plates, one-click blur, and object pinning.
 - **[8. Cinematic Color Grading with Scopes](./tutorials/08-color-grading-scopes)** — Waveform, vectorscope, 3-way wheels, and `.cube` LUTs.
 - **[9. Multicam Editing & Mastering](./tutorials/09-multicam-mastering)** — Live multi-camera switching and master GPU rendering.
+- **[10. Record a Voiceover with the Teleprompter](./tutorials/10-record-voiceover)** — Script, record, and optional noise removal in the Record workspace.
+- **[11. Build a 3D Title](./tutorials/11-3d-title)** — Extrude a text clip, then place it in the 3D workspace.
+- **[12. Make a Simple Effect in Forge](./tutorials/12-simple-forge-effect)** — Change the starting tint effect and install it.
+- **[13. Write a Procedural Clip](./tutorials/13-procedural-clip)** — Create a sphere package and add it to the timeline.
+- **[14. Design a Custom Workspace](./tutorials/14-custom-workspace)** — Arrange panels in Settings and switch to the new layout.
 
 ### Workspaces
 - **[Workspaces](./workspaces/overview)** — Header switcher, Everyday and Studio, `Alt+1`–`Alt+9`, previous and next, hiding workspaces, the portrait alternative, and the workspace designer.
