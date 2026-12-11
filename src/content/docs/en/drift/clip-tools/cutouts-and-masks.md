@@ -21,16 +21,15 @@ To isolate or shape an area on any visual clip (video, image, or adjustment laye
 
 | Shape Type | Shortcut | Usage |
 |---|---|---|
-| **Rectangle** | — | Boxes, signs, screens, and lower thirds. |
-| **Circle / Ellipse** | — | Faces, spotlights, and circular vignettes. |
-| **Polygon / Polyline** | `P` | Click anchor points around complex irregular objects; press **Enter** to close the shape. |
-| **Brush Mask** | `A` | Freehand drawing with adjustable brush radius (`[` and `]`). |
+| **Rectangle** | `R` | A box. These shortcuts apply while masking. |
+| **Ellipse** | `E` | An oval. |
+| **Polygon** | `P` | Click points. **Enter** or a click on the first point closes the shape. |
+| **Brush** | `B` | Paint the mask. `[` and `]` change the radius. `X` switches paint and erase. |
+| **AI object** | `A` | Click a subject for a cutout. |
 
 ### Mask Properties
-- **Feather**: Softens the mask boundary from sharp cut to smooth atmospheric falloff (`0 px` to `200 px`).
-- **Opacity**: Master transparency of the masked area.
-- **Expansion**: Uniformly expands or contracts the mask boundary outward or inward.
-- **Invert**: Flips the matte so the inside becomes transparent and the outside remains visible.
+- **Feather**: Softens the mask edge, in pixels.
+- **Invert**: Flips the matte.
 
 > [!TIP]
 > Enable **Keep mask handles up** in the preview options menu (`⋯`) if you want the mask outlines to remain visible on the preview even when you click away to another clip!
@@ -41,21 +40,16 @@ To isolate or shape an area on any visual clip (video, image, or adjustment laye
 
 Drift eliminates greenscreens by leveraging two cutting-edge neural segmentation backends:
 
-1. Select your video clip and click **Cut out subject** in the Masks inspector (or press **A** in AI mode).
-2. The **Cut out subject** dialog opens. Select your AI engine:
+1. Select the clip and click **Remove background** (Properties → Masks, or Assets → Masks). `A` is the AI object mask tool while masking.
+2. The window is titled **Remove background**.
 
-### RVM (Robust Video Matting) — People Automatic
-- Specifically trained on human matting.
-- Requires zero clicking: automatically detects faces, hair, clothing, and limbs across the entire clip.
-- Variants:
-  - **Best quality (ResNet50)**: Superior strand-level hair preservation and motion blur matting.
-  - **Fast (MobileNetV3)**: Optimized for fast rendering on laptops and portable devices.
+### People (automatic)
+RVM cuts out people with nothing to click. **Quality** is **Best quality (slower)** or **Fast**.
 
-### SAM 2 (Segment Anything Model 2) — Click to Pick
-- Universal segmenter capable of isolating any visual entity (cars, animals, furniture, clothing, sports balls).
-- **Left-Click** on the preview to add positive inclusion points (green dots).
-- **Right-Click** to add exclusion points (red dots) for background elements.
-- SAM 2 automatically propagates the mask forward and backward through time.
+### Anything (click to pick)
+SAM 2. **Left-click** marks the subject. **Right-click** marks what to exclude. Click a marker to remove it. **Clear points** removes the marks. Then click **Remove background** to run the pass over the clip.
+
+The cutout adds a mask layer under the clip. The clip itself is left alone.
 
 ---
 
@@ -70,7 +64,7 @@ In scenes with fast motion, motion blur, or occlusion, an AI model might occasio
    - Press **X** to toggle between **Paint to Add** (restore missing area) and **Paint to Erase** (erase unwanted background bleed).
 3. Paint directly on the preview over the affected pixels.
 4. Drift records a frame-specific fix for that exact timestamp without disrupting the AI track on neighboring frames.
-5. If you want to undo your brush stroke, click **Clear fix** in the inspector to restore the default AI matte.
+5. **Clear fix on this frame** restores that frame.
 
 ---
 
@@ -80,12 +74,8 @@ Censoring a face, credit card, license plate, or computer monitor is a one-click
 
 1. Create a mask over the object you wish to censor.
 2. (Optional) Run the motion tracker so the mask follows the moving object across the frame.
-3. In the mask row inside the Properties panel, click **Blur this area** or **Pixelate this area**.
-4. Drift automatically:
-   - Moves the mask shape onto a linked **Adjustment Layer**.
-   - Applies a GPU Gaussian Blur or Mosaic Pixelate effect.
-   - Preserves any optical motion tracking paths attached to the mask!
-5. Use the **Blur Radius** or **Pixel Size** slider to adjust censorship intensity.
+3. In the masking panel, click **Blur this area** and choose **Blur** or **Pixelate**.
+4. **Blur** applies **Gaussian Blur (GPU)**. **Pixelate** applies **Pixelate**. Drift reports **Blur added on an adjustment layer. Adjust the amount in the Effects tab.**
 
 ---
 
