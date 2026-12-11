@@ -10,7 +10,7 @@ Use Audio when you are balancing tracks, adding audio effects, and checking loud
 
 Clip-level volume, fades, and effects are written up in [Audio](../clip-tools/audio). This page is the layout.
 
-![Audio mixer with the master fader](../assets/tutorial-05-audio-mixer.avif)
+![Audio workspace with effects, the preview, EQ, and the mixer](../assets/workspace-audio.avif)
 
 ## Layout
 
