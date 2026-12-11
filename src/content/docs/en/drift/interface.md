@@ -19,7 +19,7 @@ The top bar holds project management, workspace selection, global search, and ex
 | Control | What it does | Shortcut |
 |---|---|---|
 | **Project pill** | Shows current project name and dirty/saved state. Click to access Recent Projects, **New project**, **Open…**, **Save As…**, and **Project properties**. | `Ctrl+O`, `Ctrl+S` |
-| **Workspace Switcher** | Switch between specialized panel layouts (Edit, Color, Source Lab, Tracking, etc.). | `Alt+1` … `Alt+9` |
+| **Workspace Switcher** | Switch panel layouts. Everyday and Studio are separate groups in the menu. | `Alt+1` … `Alt+9` for the first nine in list order |
 | **Search (`Ctrl+K`)** | Universal instant search. Jump straight to any tool, panel, effect, transition, or command. | `Ctrl+K` |
 | **Extras / Marketplace** | Opens the Addon Manager to install fonts, stickers, audio effects, LUTs, and AI models. | — |
 | **Theme** | Switch between Dark and Light control-room color schemes. | — |
@@ -29,20 +29,26 @@ The top bar holds project management, workspace selection, global search, and ex
 
 ## Workspaces
 
-Drift includes dedicated workspaces tailored for specific post-production stages. Switch workspaces from the header or use shortcuts:
+The header chip switches layouts. `Alt+1` through `Alt+9` select the first nine workspaces in list order. `Ctrl+Alt+Left` and `Ctrl+Alt+Right` step through that list. Full rules, hiding, the portrait alternative, and the designer are in [Workspaces](./workspaces/overview).
 
-| Workspace | Key | Purpose |
+| Workspace | Key | Page |
 |---|---|---|
-| **Edit** | `Alt+1` | Default multi-track timeline, assets library, and inspector. |
-| **Edit Portrait** | `Alt+2` | Vertical 9:16 layout optimized for TikTok, Reels, and Shorts creators. |
-| **Source Lab** | `Alt+3` | Pre-editing, JKL shuttle logging, audio normalization, stabilization, and stream-copy trimming. |
-| **Color** | `Alt+4` | Side-by-side Color Grading wheels, Curves, Looks browser, and real-time Video Scopes. |
-| **Masking & Tracking** | `Alt+5` | AI subject cutout (SAM 2 / RVM), vector masking, optical motion tracking, and privacy blur. |
-| **Keyframes** | `Alt+6` | Dope sheet lanes and visual Bezier curve graph editor with tangent handles. |
-| **Subtitles** | `Alt+7` | Whisper AI speech-to-text auto-transcription, timing adjustments, and caption styling. |
-| **Audio** | `Alt+8` | Multi-track Audio Mixer with track faders, pan, and BS.1770 broadcast loudness metering. |
-| **Record** | `Alt+9` | Voiceover recording booth with input device selection and 3-2-1 countdown. |
-| **AI** | — | Neural network hub for speech models, audio isolation, and super-resolution upscalers. |
+| **Edit** | `Alt+1` | [Edit](./workspaces/edit) |
+| **Edit (Portrait)** | `Alt+2` | [Edit (Portrait)](./workspaces/edit-portrait) |
+| **Source Lab** | `Alt+3` | [Source Lab](./workspaces/source-lab) |
+| **Audio** | `Alt+4` | [Audio](./workspaces/audio) |
+| **Record** | `Alt+5` | [Record](./workspaces/record) |
+| **Subtitles** | `Alt+6` | [Subtitles](./workspaces/subtitles) |
+| **AI** | `Alt+7` | [AI](./workspaces/ai) |
+| **Color** | `Alt+8` | [Color](./workspaces/color) |
+| **Keyframes** | `Alt+9` | [Keyframes](./workspaces/keyframes) |
+| **Masking & Tracking** | — | [Masking & Tracking](./workspaces/masking-and-tracking) |
+| **3D** | — | [3D](./workspaces/3d) |
+| **Procedural** | — | [Procedural](./workspaces/procedural) |
+| **Video effect maker** | — | [Video effect maker](./workspaces/video-effect-maker) |
+| **Audio effect maker** | — | [Audio effect maker](./workspaces/audio-effect-maker) |
+
+On macOS those chords display with Option for Alt and Command for Ctrl.
 
 ---
 
