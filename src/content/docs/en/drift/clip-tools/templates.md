@@ -17,7 +17,7 @@ effects and motion for you.
    Transition, and others).
 3. Drag a template onto a clip (or follow on-screen placement hints).
 
-Some templates show **Needs cutout** — run **Cut out subject…** first (see
+Some templates show **Needs cutout**. Run **Remove background** first (see
 [Cutouts and masks](./cutouts-and-masks)). Beat-oriented templates work best with
 music on an audio track.
 
