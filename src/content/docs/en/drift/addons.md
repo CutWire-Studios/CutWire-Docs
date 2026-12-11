@@ -78,10 +78,11 @@ feature controls. Clicking it opens Extras on the right category.
 
 | Option | Meaning |
 |---|---|
-| **Automatic (recommended)** | Uses the fastest option you have installed; falls back to this computer if the graphics card can’t help. |
-| **This computer** | Force CPU. |
-| **NVIDIA graphics (faster)** | CUDA, when that pack is installed. |
-| **Graphics card (faster)** | WebGPU (or similar), when that pack is installed. |
+| **Automatic (recommended)** | Uses the fastest option you have installed, and uses this computer if the graphics card can't help. |
+| **Processor (CPU)** | Force CPU. |
+| **NVIDIA CUDA** | Shown when that pack is installed. |
+| **WebGPU (any graphics card)** | Shown when that pack is installed. |
+| **AMD ROCm (MIGraphX)**, **AMD MIGraphX (Windows ML)**, or **Windows ML (DirectX 12)** | Each appears only when that pack is installed. |
 
 If Drift says **Restart Drift for this to take effect**, quit and reopen after
 changing the core runtime. Switching acceleration plugins on an already-loaded
@@ -94,8 +95,8 @@ Open **Extras → AI tools** and install only what you need:
 | Tool | About | Used for |
 |---|---|---|
 | **Speech recognition** (~670 MB) | Whisper | [Auto captions](./clip-tools/captions) |
-| **Subject cutout** (~190 MB) | SAM2 | [Cut outs](./clip-tools/cutouts-and-masks) |
-| **Face model** (~5 MB) | Face landmarks | Funny Face [effects](./clip-tools/effects) |
+| **People cutout** (~20 MB) and **click-to-pick cutout** (~190 MB) | RVM and SAM 2 | [Cut outs](./clip-tools/cutouts-and-masks) |
+| **Face detection** (~5 MB) | Face landmarks | Face [effects](./clip-tools/effects) |
 | **Noise cleanup** (~9 MB) | DeepFilter | [Remove noise](./clip-tools/audio) |
 
 You can install several tools; they share the same AI engine.
@@ -115,18 +116,15 @@ If speech isn’t found, Drift reports **No speech detected**.
 
 ### Use subject cutout
 
-1. Select a visual clip → **Properties → Cutouts**.
-2. Click **Cut out subject…** (install prompts appear if the model or engine is
-   missing).
-3. In the **Cut out subject** window:
-   - Scrub **Frame** to a clear moment of the subject.
-   - **Left-click** marks the subject (green); **right-click** marks areas to
-     exclude (red). Click a marker to remove it.
-   - Choose a **Result**: **Two clips (subject + background)** or **Hide
-     everything except the subject**.
-   - Click **Cut out subject** (or **Cut out & apply effect** when a template
-     requested the cutout).
-4. Longer clips take longer — each moment is processed. Use **Cancel** to stop.
+1. Select a visual clip, then open **Properties → Masks** or **Assets → Masks** and click **Remove background**.
+2. The **Remove background** window opens. Install prompts appear if the model or engine is missing.
+3. Scrub **Frame** to a clear moment.
+4. When more than one cutout model is installed, **Cut out** offers **People (automatic)** or **Anything (click to pick)**.
+   - People are cut out with nothing to click. **Quality** is **Best quality (slower)** or **Fast**.
+   - For click-to-pick, **Left-click** marks the subject and **right-click** marks what to exclude. Click a marker to remove it. **Clear points** removes the marks.
+5. The cutout adds a mask layer under the clip. The clip itself is left alone. Flip that mask to the background, or remove it, from the Masks tab.
+6. Click **Remove background**, or **Cut out & apply effect** when a template requested the cutout.
+7. Longer clips take longer. Each moment is processed. Use **Cancel** to stop.
 
 Details and geometric masks: [Cutouts and masks](./clip-tools/cutouts-and-masks).
 
@@ -134,7 +132,7 @@ Details and geometric masks: [Cutouts and masks](./clip-tools/cutouts-and-masks)
 
 1. Install the face model + AI engine.
 2. Select a clip → **Properties → Effects**.
-3. Click **Detect faces…** (or **Re-detect faces** after a cut/reframe).
+3. Click **Scan for faces…** (or **Re-detect faces** when the clip was already scanned).
 4. Apply Funny Face effects from **Assets → Effects** (Alien Head, Big Eyes, and
    so on).
 5. **Clear face track** removes stored face data when you no longer need it.
@@ -168,8 +166,8 @@ shows **Extra packs needed**:
 ### Tips
 
 - Install the **AI engine first**, then the tool — the UI guides you that way.
-- GPU packs need matching hardware/drivers; if results look wrong or fail, set
-  **How AI runs** to **This computer** and retry.
+- GPU packs need matching hardware and drivers. If results look wrong or fail, set
+  **How AI runs** to **Processor (CPU)** and retry.
 - Large downloads (especially Whisper) need a network connection; Extras shows
   *Can't reach the download store* with **Retry** when offline.
 - Removing a pack from Extras deletes its downloaded data; you can install again
