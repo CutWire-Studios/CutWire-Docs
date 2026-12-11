@@ -1,0 +1,13 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { localeFromPath, localizedPath, useTranslations } from "../i18n/ui";
+const locale = localeFromPath(Astro.url.pathname);
+const t = useTranslations(locale);
+---
+<BaseLayout title={t("notFound")} {locale} alternates={[locale]}>
+  <main class="mx-auto max-w-3xl px-4 pt-40 text-center">
+    <h1 class="text-display-lg">{t("notFound")}</h1>
+    <p class="mt-4 text-on-surface-variant">{t("notFoundBody")}</p>
+    <a class="mt-8 inline-block font-semibold text-primary" href={localizedPath("/", locale)}>{t("backHome")}</a>
+  </main>
+</BaseLayout>

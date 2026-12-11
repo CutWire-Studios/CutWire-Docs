@@ -1,0 +1,17 @@
+---
+import { useTranslations } from "../i18n/ui";
+interface Props { headings: { depth: number; slug: string; text: string }[]; locale: string }
+const { headings, locale } = Astro.props;
+const t = useTranslations(locale);
+const items = headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+{items.length > 0 && (
+  <nav aria-label={t("onThisPage")} class="text-sm">
+    <p class="mb-3 font-semibold">{t("onThisPage")}</p>
+    <ul class="space-y-1.5 border-l border-border">
+      {items.map((h) => (
+        <li><a href={`#${h.slug}`} class:list={["block -ml-px border-l border-transparent py-0.5 text-on-surface-variant hover:border-primary hover:text-on-surface", h.depth === 3 ? "pl-6" : "pl-3"]}>{h.text}</a></li>
+      ))}
+    </ul>
+  </nav>
+)}

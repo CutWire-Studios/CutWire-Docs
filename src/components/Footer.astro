@@ -1,0 +1,31 @@
+---
+import { localizedPath, useTranslations } from "../i18n/ui";
+import { PRODUCTS } from "../lib/products";
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+---
+<footer class="mt-20 w-full border-t border-border">
+  <div class="mx-auto grid max-w-7xl gap-8 px-4 py-12 md:grid-cols-3 md:px-6">
+    <div>
+      <img src="/logo-with-name-light.svg" alt="CutWire Studios" class="h-8 w-auto dark:hidden" width="180" height="48" />
+      <img src="/logo-with-name.svg" alt="" aria-hidden="true" class="hidden h-8 w-auto dark:block" width="180" height="48" />
+      <p class="mt-4 max-w-xs text-sm text-on-surface-variant">{t("footerTagline")}</p>
+    </div>
+    <div>
+      <p class="text-sm font-semibold">{t("products")}</p>
+      <ul class="mt-4 space-y-3 text-sm text-on-surface-variant">
+        {PRODUCTS.map((p) => <li><a class="hover:text-on-surface" href={localizedPath(p.id, locale)}>{p.name}</a></li>)}
+      </ul>
+    </div>
+    <div>
+      <p class="text-sm font-semibold">CutWire Studios</p>
+      <ul class="mt-4 space-y-3 text-sm text-on-surface-variant">
+        <li><a class="hover:text-on-surface" href="https://cutwire.org">cutwire.org</a></li>
+        <li><a class="hover:text-on-surface" href="https://github.com/CutWire-Studios/CutWire-Docs">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="mx-auto max-w-7xl border-t border-border px-4 py-6 text-sm text-on-surface-variant md:px-6">
+    © {new Date().getFullYear()} CutWire Studios. All rights reserved.
+  </div>
+</footer>

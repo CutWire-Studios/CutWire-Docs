@@ -1,0 +1,53 @@
+---
+import { render } from "astro:content";
+import DocsLayout from "../layouts/DocsLayout.astro";
+import Toc from "./Toc.astro";
+import { flatten, type Page } from "../lib/docs";
+import { useTranslations, localizedPath } from "../i18n/ui";
+import { EDIT_URL } from "../lib/products";
+interface Props { page: Page; alternates: string[] }
+const { page, alternates } = Astro.props;
+const { locale, product, tree } = page;
+const t = useTranslations(locale);
+const current = localizedPath(page.slug, locale);
+
+let Content: any, headings: any[] = [];
+if (page.type === "doc") ({ Content, headings } = await render(page.doc.entry));
+
+const flat = flatten(tree);
+const idx = page.type === "doc" ? flat.findIndex((d) => d.key === page.doc.key) : -1;
+const prev = idx > 0 ? flat[idx - 1] : undefined;
+const next = idx >= 0 ? flat[idx + 1] : undefined;
+const title = page.type === "doc" ? page.doc.title : page.category.label;
+const description = page.type === "doc" ? page.doc.description : page.category.description;
+---
+<DocsLayout {title} {description} {locale} {product} slug={page.slug} {tree} {current} {alternates}>
+  <main>
+    <article class="docs-prose prose prose-lg" data-pagefind-body>
+      {page.type === "doc" ? (
+        <>
+          {page.doc.fallback && <p class="not-prose mb-6 rounded-xl border border-border bg-muted px-4 py-3 text-sm">{t("notTranslated")}</p>}
+          <Content />
+        </>
+      ) : (
+        <>
+          <h1>{page.category.label}</h1>
+          {page.category.description && <p class="lead">{page.category.description}</p>}
+          <ul>
+            {page.category.children.map((c) => (
+              <li><a href={c.kind === "doc" ? c.href : c.href}>{c.kind === "doc" ? c.title : c.label}</a></li>
+            ))}
+          </ul>
+        </>
+      )}
+    </article>
+    {page.type === "doc" && (
+      <div class="mt-10 text-sm"><a class="text-on-surface-variant hover:text-on-surface" href={EDIT_URL + page.doc.editPath}>{t("editPage")} ↗</a></div>
+    )}
+    <nav class="mt-10 grid gap-4 sm:grid-cols-2">
+      {prev ? <a href={prev.href} class="rounded-xl border border-border p-4 hover:bg-muted"><span class="block text-xs text-on-surface-variant">{t("previous")}</span><span class="font-semibold">{prev.title}</span></a> : <span />}
+      {next && <a href={next.href} class="rounded-xl border border-border p-4 text-right hover:bg-muted"><span class="block text-xs text-on-surface-variant">{t("next")}</span><span class="font-semibold">{next.title}</span></a>}
+    </nav>
+  </main>
+  <Toc slot="toc" {headings} {locale} />
+</DocsLayout>

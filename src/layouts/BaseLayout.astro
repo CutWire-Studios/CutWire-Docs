@@ -1,0 +1,59 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { defaultLocale, localizedPath, useTranslations } from "../i18n/ui";
+
+interface Props {
+  title: string;
+  description?: string;
+  locale: string;
+  product?: string;
+  slug?: string;
+  alternates?: string[];
+}
+const { title, description, locale, product, slug = "", alternates = [locale] } = Astro.props;
+const t = useTranslations(locale);
+const desc = description ?? t("homeLede");
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    {alternates.map((l) => <link rel="alternate" hreflang={l} href={new URL(localizedPath(slug, l), Astro.site)} />)}
+    {alternates.length > 1 && <link rel="alternate" hreflang="x-default" href={new URL(localizedPath(slug, defaultLocale), Astro.site)} />}
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={locale} />
+    <link rel="icon" href="/img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script is:inline>
+      (() => {
+        const saved = localStorage.getItem("theme");
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.classList.toggle("dark", dark);
+      })();
+    </script>
+  </head>
+  <body data-product={product} class="min-h-screen">
+    <Header {locale} {product} {slug} {alternates} />
+    <slot />
+    <Footer {locale} />
+    <script>
+      document.addEventListener("click", (e) => {
+        const btn = (e.target as HTMLElement).closest("[data-theme-toggle]");
+        if (!btn) return;
+        const dark = !document.documentElement.classList.contains("dark");
+        document.documentElement.classList.toggle("dark", dark);
+        localStorage.setItem("theme", dark ? "dark" : "light");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+---
+import Home from "../../components/Home.astro";
+import { localeCodes } from "../../i18n/ui";
+import { nonDefaultLocales } from "../../lib/docs";
+export function getStaticPaths() {
+  return nonDefaultLocales.map((locale) => ({ params: { locale } }));
+}
+const { locale } = Astro.params;
+---
+<Home {locale} alternates={localeCodes} />

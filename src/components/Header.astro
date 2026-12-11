@@ -1,0 +1,87 @@
+---
+import { locales, localizedPath, useTranslations } from "../i18n/ui";
+import { PRODUCTS, DEFAULT_CTA } from "../lib/products";
+import { Sun, Moon, Search } from "./icons";
+interface Props { locale: string; product?: string; slug: string; alternates: string[] }
+const { locale, product, slug } = Astro.props;
+const t = useTranslations(locale);
+const cta = PRODUCTS.find((p) => p.id === product)?.cta ?? DEFAULT_CTA;
+---
+<header class="fixed inset-x-0 top-0 z-50">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 pt-4 md:px-6">
+    <a href={localizedPath("/", locale)} class="glass flex min-h-11 items-center gap-2 rounded-full px-3 py-1 hover:opacity-80">
+      <img src="/logo-with-name-light.svg" alt="CutWire Studios" class="h-8 w-auto dark:hidden" width="180" height="48" />
+      <img src="/logo-with-name.svg" alt="" aria-hidden="true" class="hidden h-8 w-auto dark:block" width="180" height="48" />
+      <span class="text-sm font-semibold text-on-surface-variant">{t("docs")}</span>
+    </a>
+
+    <div class="glass flex items-center rounded-full px-1.5 py-1">
+      <nav class="hidden items-center gap-0.5 text-sm sm:flex">
+        {PRODUCTS.map((p) => (
+          <a
+            href={localizedPath(p.id, locale)}
+            class:list={["inline-flex min-h-11 items-center rounded-full px-3.5 font-medium", p.id === product ? "" : "opacity-70 hover:opacity-100"]}
+          >{p.name.replace("CutWire ", "")}</a>
+        ))}
+      </nav>
+      <button type="button" data-search-open class="inline-flex size-11 cursor-pointer items-center justify-center rounded-full" aria-label={t("search")}>
+        <Search class="size-5" />
+      </button>
+      {Object.keys(locales).length > 1 ? (
+        <details class="relative">
+          <summary class="inline-flex min-h-11 cursor-pointer list-none items-center rounded-full px-3 text-sm font-medium uppercase" aria-label={t("language")}>{locale}</summary>
+          <ul class="glass absolute right-0 mt-2 min-w-36 rounded-xl p-1">
+            {Object.entries(locales).map(([code, l]) => (
+              <li>
+                <a
+                  href={localizedPath(slug, code)}
+                  class:list={["block rounded-lg px-3 py-2 text-sm hover:bg-muted", code === locale && "font-semibold"]}
+                  hreflang={code}
+                >{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+      <button type="button" data-theme-toggle class="inline-flex size-11 cursor-pointer items-center justify-center rounded-full active:scale-[0.97]">
+        <Sun class="size-5 hidden dark:block" aria-label={t("switchToLight")} />
+        <Moon class="size-5 dark:hidden" aria-label={t("switchToDark")} />
+      </button>
+      <a href={cta.href} class="ml-1 hidden min-h-11 items-center rounded-full bg-primary px-4 text-sm font-semibold text-primary-foreground hover:opacity-90 md:inline-flex">{cta.label} ↗</a>
+    </div>
+  </div>
+
+  <dialog id="search-dialog" class="m-auto mt-24 w-[min(40rem,92vw)] rounded-2xl border border-border bg-surface p-4 text-on-surface backdrop:bg-black/50">
+    <div id="search"></div>
+  </dialog>
+</header>
+
+<script>
+  const dialog = document.getElementById("search-dialog") as HTMLDialogElement;
+  let loaded = false;
+  async function load() {
+    if (loaded) return;
+    loaded = true;
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "/pagefind/pagefind-ui.css";
+    document.head.append(css);
+    await new Promise((res, rej) => {
+      const s = document.createElement("script");
+      s.src = "/pagefind/pagefind-ui.js";
+      s.onload = res;
+      s.onerror = rej;
+      document.head.append(s);
+    });
+    // @ts-expect-error injected by pagefind-ui.js
+    new PagefindUI({ element: "#search", showSubResults: true, autofocus: true, resetStyles: false });
+  }
+  document.querySelector("[data-search-open]")?.addEventListener("click", async () => {
+    dialog.showModal();
+    await load().catch(() => {});
+  });
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === "k") { e.preventDefault(); dialog.showModal(); load().catch(() => {}); }
+  });
+</script>

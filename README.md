@@ -1,41 +1,18 @@
-# Website
+# CutWire Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Astro site for docs.cutwire.org (Prism + Drift).
 
-## Installation
-
-```bash
-yarn
+```
+pnpm dev       # dev server
+pnpm build     # astro build + Pagefind index -> dist/
+pnpm preview   # build and serve via wrangler
+pnpm deploy    # build and deploy to Cloudflare
 ```
 
-## Local Development
+## Content
+Docs live in `src/content/docs/<locale>/<product>/`. Sidebar order comes from `sidebar_position` front matter and `_category_.json` files.
 
-```bash
-yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+## Adding a language
+1. Add the code to `i18n.locales` in `astro.config.mjs`.
+2. Add a UI string entry in `src/i18n/ui.ts`.
+3. Add translated pages under `src/content/docs/<locale>/...`. Missing pages fall back to English with a notice.

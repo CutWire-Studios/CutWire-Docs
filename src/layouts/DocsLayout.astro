@@ -1,0 +1,35 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import SidebarNodes from "../components/SidebarNodes.astro";
+import { Menu } from "../components/icons";
+import { useTranslations } from "../i18n/ui";
+import { PRODUCTS } from "../lib/products";
+import type { Node } from "../lib/docs";
+interface Props {
+  title: string; description?: string; locale: string; product: string; slug: string;
+  tree: Node[]; current: string; alternates: string[];
+}
+const { title, description, locale, product, slug, tree, current, alternates } = Astro.props;
+const t = useTranslations(locale);
+const productName = PRODUCTS.find((p) => p.id === product)?.name ?? product;
+---
+<BaseLayout title={`${title} · ${productName} Docs`} {description} {locale} {product} {slug} {alternates}>
+  <div class="mx-auto flex max-w-7xl gap-10 px-4 pt-28 md:px-6">
+    <aside class="hidden w-64 shrink-0 lg:block">
+      <div class="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pb-8 pr-2">
+        <p class="mb-3 px-3 text-xs font-semibold uppercase tracking-wide text-on-surface-variant">{productName}</p>
+        <SidebarNodes nodes={tree} {current} />
+      </div>
+    </aside>
+    <div class="min-w-0 flex-1">
+      <details class="mb-6 rounded-xl border border-border lg:hidden">
+        <summary class="flex cursor-pointer list-none items-center gap-2 px-4 py-3 text-sm font-semibold"><Menu class="size-4" />{t("menu")}</summary>
+        <div class="border-t border-border p-3"><SidebarNodes nodes={tree} {current} /></div>
+      </details>
+      <slot />
+    </div>
+    <aside class="hidden w-56 shrink-0 xl:block">
+      <div class="sticky top-24"><slot name="toc" /></div>
+    </aside>
+  </div>
+</BaseLayout>

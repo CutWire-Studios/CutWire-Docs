@@ -1,0 +1,28 @@
+---
+import SidebarNodes from "./SidebarNodes.astro";
+import { ChevronRight } from "./icons";
+import type { Node } from "../lib/docs";
+interface Props { nodes: Node[]; current: string }
+const { nodes, current } = Astro.props;
+const contains = (n: Node): boolean => n.kind === "doc" ? n.href === current : n.href === current || n.children.some(contains);
+---
+<ul class="space-y-0.5">
+  {nodes.map((n) => n.kind === "doc" ? (
+    <li>
+      <a href={n.href} aria-current={n.href === current ? "page" : undefined}
+        class:list={["block rounded-lg px-3 py-1.5 text-sm", n.href === current ? "bg-[var(--product)] font-semibold text-[var(--product-fg)]" : "text-on-surface-variant hover:bg-muted hover:text-on-surface"]}>{n.title}</a>
+    </li>
+  ) : (
+    <li>
+      <details open={contains(n)} class="group">
+        <summary class="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-1.5 text-sm font-semibold hover:bg-muted">
+          {n.label}
+          <ChevronRight class="size-4 transition-transform group-open:rotate-90" />
+        </summary>
+        <div class="ml-3 mt-0.5 border-l border-border pl-2">
+          <SidebarNodes nodes={n.children} {current} />
+        </div>
+      </details>
+    </li>
+  ))}
+</ul>
