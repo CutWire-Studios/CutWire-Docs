@@ -19,11 +19,14 @@ To open Source Lab:
 2. Or use the keyboard shortcut: press **Alt+3** (default preset).
 
 Source Lab reorganizes your screen into a professional logging suite:
-- **Sources Bin (Left)**: Your imported source media files.
-- **Source Viewer (Center-Top)**: High-precision player displaying timecode, transport controls, and zoom.
-- **Trim Strip (Center-Bottom)**: Dual-layer strip featuring an overview timeline, a zoomed filmstrip, and a synchronized audio waveform.
-- **Ranges & Markers (Bottom-Left)**: Catalog of marked subclips and tagged sections.
-- **Process & Output (Right)**: Pre-processing tools (crop, normalize, stabilize, denoise, upscale) and export options.
+
+Source Lab's panels, also listed on [Source Lab](../workspaces/source-lab):
+
+- **Sources** (top left).
+- **Source Lab Viewer** (top center).
+- **Process** and **Output** (top right, tabs). **Process** is in front.
+- **Source Lab Trim** (bottom, the wider part).
+- **Ranges & Markers** (bottom right).
 
 ---
 
