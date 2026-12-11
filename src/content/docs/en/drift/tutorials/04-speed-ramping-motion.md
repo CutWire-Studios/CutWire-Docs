@@ -8,6 +8,8 @@ description: "Build cinematic action montages using Drift's visual speed curve e
 
 Static footage can feel flat. By pairing **speed ramping** (seamlessly transitioning between fast-forward and slow-motion) with **Bezier keyframed camera moves**, you can turn ordinary action or travel clips into cinematic showstoppers.
 
+![Speed curve editor](../assets/speed-curve.avif)
+
 ---
 
 ## 1. Select the Clip & Open the Speed Inspector

@@ -10,6 +10,8 @@ Varying playback velocity — from smooth optical slow motion to high-energy spe
 
 ![Speed & Fade properties](../assets/speed-fade.avif)
 
+![Speed curve editor](../assets/speed-curve.avif)
+
 ---
 
 ## 1. Constant Playback Speed & Reverse
