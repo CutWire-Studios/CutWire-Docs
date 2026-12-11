@@ -10,6 +10,8 @@ Whether you are blurring a license plate in a vlog, censoring sensitive document
 
 In this tutorial, you will track moving objects, apply a one-click privacy blur, and anchor animated text to follow movement across the scene.
 
+![Trackers with Track whole clip](../assets/tracking-panel.avif)
+
 ---
 
 ## 1. Open the Masking & Tracking Workspace

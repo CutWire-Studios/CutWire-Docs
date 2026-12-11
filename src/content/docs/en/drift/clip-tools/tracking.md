@@ -8,6 +8,8 @@ description: "Master Drift's AI motion tracking engine: point tracking, planar t
 
 Motion tracking calculates optical pixel vectors across frames, allowing masks, graphic overlays, text callouts, and adjustment layers to lock onto and follow moving people and objects throughout a shot.
 
+![Trackers with Track whole clip](../assets/tracking-panel.avif)
+
 ---
 
 ## Tracking Solve Modes

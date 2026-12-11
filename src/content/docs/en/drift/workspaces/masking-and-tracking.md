@@ -10,6 +10,10 @@ Use Masking & Tracking when you are cutting a shape out of a clip or pinning som
 
 Mask drawing is in [Cutouts and masks](../clip-tools/cutouts-and-masks). Motion tracking is in [Tracking](../clip-tools/tracking).
 
+![Mask tools on the selected clip](../assets/masking-panel.avif)
+
+![Trackers with Track whole clip](../assets/tracking-panel.avif)
+
 ## Layout
 
 The top is about two thirds of the window. The bottom is the timeline.
