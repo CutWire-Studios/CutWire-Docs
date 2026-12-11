@@ -15,8 +15,8 @@ Click the **project pill** in the header (or use shortcuts):
 
 | Action | How |
 |---|---|
-| **New project** | **Initialize new project** (`Ctrl+N`). Drift may ask you to [choose a layout](./settings) again. |
-| **Open** | **Open project…** (`Ctrl+O`) — filter *Drift project (*.drift)*. |
+| **New project** | **New project** (`Ctrl+N`). Drift may ask you to [choose a layout](./getting-started) again. |
+| **Open** | **Open…** (`Ctrl+O`) — filter *Drift project (*.drift)*. |
 | **Save** | Header save button or `Ctrl+S`. |
 | **Recent** | Listed under **Previous projects** in the project popup. Missing files show `(missing)`. |
 
