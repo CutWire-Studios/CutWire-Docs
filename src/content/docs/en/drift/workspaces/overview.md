@@ -83,6 +83,8 @@ You can also select **Edit (Portrait)** itself (`Alt+2`). That makes it the acti
 
 ## Workspace designer
 
+![Workspace designer with the panel palette](../assets/workspaces-settings.avif)
+
 Settings → **Workspaces** → **Layout designer**, or **Customize layouts in Settings…** on the header menu.
 
 Nothing in the editor changes until you click **Save**. The page says so: drag a panel onto an edge of another block to split it, or onto its middle to add a tab.

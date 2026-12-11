@@ -8,6 +8,8 @@ description: Build a panel layout in Settings, save it, and switch to it from th
 
 A workspace is a saved split of panels. This walk makes a new one. The controls are on [Workspaces](../workspaces/overview).
 
+![Workspace designer with the panel palette](../assets/workspaces-settings.avif)
+
 ## 1. Open the designer
 
 1. Click the workspace chip in the header.
