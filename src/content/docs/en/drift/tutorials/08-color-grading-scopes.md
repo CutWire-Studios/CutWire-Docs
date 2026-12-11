@@ -8,6 +8,8 @@ description: "Transform flat footage into a cinematic film aesthetic using Drift
 
 Color grading sets the mood, time of day, and emotional tone of your video. In this tutorial, you will master Drift's **Color Workspace**, read live video scopes to ensure accurate exposure, balance color using 3-way wheels, import `.cube` 3D LUTs, and add analog film textures.
 
+![Color workspace with looks, the graded frame, and scopes](../assets/workspace-color.avif)
+
 ---
 
 ## 1. Open the Color Workspace

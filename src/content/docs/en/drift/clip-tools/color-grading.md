@@ -8,6 +8,8 @@ description: "Master professional color grading in Drift: live scopes (waveform,
 
 Color grading establishes the emotional atmosphere and visual continuity of your project. Drift features a dedicated **Color Workspace** featuring live video scopes, 3-way color wheels, tone curves, `.cube` 3D LUT import, and cinematic finishing effects.
 
+![Color workspace with looks, the graded frame, and scopes](../assets/workspace-color.avif)
+
 ---
 
 ## 1. The Color Workspace Layout (`Alt+8`)

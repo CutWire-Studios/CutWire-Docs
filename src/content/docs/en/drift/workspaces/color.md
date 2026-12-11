@@ -10,6 +10,8 @@ Use Color when you are grading a clip and want the looks, the picture, and the s
 
 The wheels, curves, and scopes are described in [Color grading](../clip-tools/color-grading). This page is the layout those controls open in.
 
+![Color workspace with looks, preview, scopes, and the color panel](../assets/workspace-color.avif)
+
 ## Layout
 
 The top is about 60 percent of the window. The bottom is the rest.
