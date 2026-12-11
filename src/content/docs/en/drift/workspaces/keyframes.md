@@ -10,6 +10,8 @@ Use Keyframes when you are timing animation across several properties and want t
 
 How to set a keyframe on a property is in [Keyframes](../clip-tools/keyframes).
 
+![Keyframe lanes for transform and audio](../assets/keyframes.avif)
+
 ## Layout
 
 The top half matches Edit's row. The bottom half is the keyframe editor over the timeline.
