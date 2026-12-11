@@ -15,7 +15,7 @@ Captions are essential for mobile viewers who watch without sound. Drift feature
 ## 1. Generating Auto-Captions with Whisper AI
 
 1. Place your talking video or dialogue clip on the timeline.
-2. Open the **Subtitles** tab in the Assets panel (speech bubble icon), or open the **Subtitles Workspace** (**Alt+7**).
+2. Open the **Subtitles** tab in the Assets panel (speech bubble icon), or open the **Subtitles Workspace** (**Alt+6**).
 3. If Whisper is not installed yet, click **Download Whisper Speech Model** to fetch the ONNX speech recognition package from the Addons catalog.
 4. Set transcription parameters:
    - **Language**: Choose your language (English, Spanish, French, German, Japanese, Chinese, etc.) or select **Auto-detect**.
@@ -28,9 +28,9 @@ Captions are essential for mobile viewers who watch without sound. Drift feature
 
 ---
 
-## 2. Dedicated Subtitle Workspace (`Alt+7`)
+## 2. Dedicated Subtitle Workspace (`Alt+6`)
 
-For long-form dialogue, switch to the **Subtitles Workspace** (**Alt+7**):
+For long-form dialogue, switch to the **Subtitles** workspace (`Alt+6`). The panel arrangement is on [Subtitles](../workspaces/subtitles).
 - **Subtitle Lane Panel**: Overview of all cues across the timeline with word-level boundaries.
 - **Subtitle Text Panel**: Fast text transcription editor; tab through cues to fix typos without touching the mouse.
 - **Subtitle Timing Panel**: Exact start and end millisecond timestamps.
