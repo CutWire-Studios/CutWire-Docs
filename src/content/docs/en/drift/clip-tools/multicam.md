@@ -29,8 +29,8 @@ When shooting podcasts, interviews, musical performances, or live events with tw
 ## 2. Opening the Multicam Window (`Ctrl+Shift+C`)
 
 1. Select the stacked camera clips across your tracks.
-2. Press **Ctrl+Shift+C** (`Cmd+Shift+C` on macOS), or select **Tools ➔ Multicam** from the top menu.
-3. The **Multicam Window** opens:
+2. Press **Ctrl+Shift+C** (`Cmd+Shift+C` on macOS), or choose **Multicam…** from the header **Video** menu.
+3. The **Multicam** window opens:
    - The primary display subdivides into a multi-camera monitor showing Camera A, Camera B, and Camera C playing simultaneously in sync.
    - The currently active camera angle is highlighted with a bold colored border.
 
@@ -54,6 +54,6 @@ Cut between camera angles in real time as dialogue unfolds:
 
 When you finish your switching pass:
 
-- **Save combined**: Flattens the entire multi-camera performance into a single master track on `Track 1`, trimming and stitching the selected camera sections together seamlessly.
-- **Save as separate tracks**: Keeps all original tracks intact, blading the non-active segments so you can roll and ripple edits manually later.
+- **Save combined**: Writes the switched shots onto the topmost angle and removes the other angles' clips.
+- **Save as separate tracks**: Writes each angle's used slices back onto that angle's track.
 - Click **Save combined** to update your timeline with the finished cut!
