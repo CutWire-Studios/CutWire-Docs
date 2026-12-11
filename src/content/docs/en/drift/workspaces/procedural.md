@@ -10,6 +10,8 @@ Use Procedural to edit the package behind a procedural clip: `main.lua`, its sha
 
 **First time** under **Experience with video editing** hides it. **None** under **Working with AI agents** hides it too. Turn it back on from **Workspaces in the switcher**. See [Workspaces](./overview).
 
+![Procedural editor open on main.lua](../assets/procedural-editor.avif)
+
 ## Layout
 
 The top is about two thirds of the window. The bottom is the console beside the timeline.

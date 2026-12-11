@@ -10,6 +10,8 @@ description: Create a procedural package from the built-in sphere template, appl
 
 The workspace is hidden when **Experience with video editing** is **First time**, and when **Working with AI agents** is **None**. Turn **Procedural** back on under **Settings → Personalize → Workspaces in the switcher**.
 
+![Procedural editor open on main.lua](../assets/procedural-editor.avif)
+
 ## 1. Open Procedural
 
 In the header, open **Studio** and choose **Procedural**. There is no `Alt+number`.
