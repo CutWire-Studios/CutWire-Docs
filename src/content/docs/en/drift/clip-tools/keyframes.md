@@ -81,9 +81,9 @@ Click **Normalize** on the Keyframes toolbar:
 Virtually every parameter across Drift supports animation:
 
 - **Transform**: Position X/Y/Z, Scale, Rotation (Pitch/Yaw/Roll), Opacity, Anchor Pivot.
-- **Audio**: Volume, Stereo Pan, Pitch Shift.
-- **Text & Shapes**: Size, Letter Spacing, Line Height, Stroke Width, Glow Blur, Gradient Angle, Gradient Offset (`offsetSpeed`), Dash Offset.
-- **Masks**: Mask Center X/Y, Width, Height, Feather, Expansion.
-- **GPU Effects**: Uniform sliders (Blur Radius, Glow Amount, Glitch Intensity, Color Temp).
-- **Depth Effects**: 3D Light coordinates (X/Y/Z), Light Intensity, Focus Depth.
+- **Audio**: Volume and pan.
+- **Text and shapes**: Size, letter spacing, line height, stroke width, and other style controls that show a keyframe diamond.
+- **Masks**: **Center X**, **Center Y**, **Width**, **Height**, and **Feather**.
+- **Effects**: Parameters that show a keyframe diamond.
+- **Depth**: **3D Relight** position and **Brightness**, and **Depth of Field** **Focus distance**.
 - **PDF Documents**: Page Scroll X/Y, Zoom factor.
