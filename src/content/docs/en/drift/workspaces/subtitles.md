@@ -10,6 +10,8 @@ Use Subtitles when you are writing and timing cues, not when you are cutting pic
 
 How cues are generated and styled is in [Captions](../clip-tools/captions). This page is the layout those tools open in.
 
+![Subtitle cue list](../assets/captions.avif)
+
 ## Layout
 
 The top is about 55 percent of the window. The bottom is the rest, split into a lane over the timeline.
