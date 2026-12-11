@@ -56,9 +56,9 @@ To align the slow-motion valley with the exact impact moment in your video:
 
 Now add a digital push-in that matches the rhythm of the speed ramp:
 
-1. In the editor header, switch the workspace to **Keyframes** (or press **Alt+6**).
+1. In the editor header, switch the workspace to **Keyframes** (or press **Alt+9**). The layout is on [Keyframes](../workspaces/keyframes).
 2. The lower pane expands into the **Keyframe Editor**, showing all animated properties.
-3. Switch the keyframe view mode from **Lanes** to **Curves** (graph editor icon at the top of the panel).
+3. Switch the keyframe view from **Lanes** to **Curves**. **Curves** is a button at the top of the Keyframes panel.
 4. Click your clip. In the Properties panel, go to the **Transform** tab:
    - Scrub the playhead to the beginning of the slow-motion ramp.
    - Click the **Keyframe diamond icon** next to **Scale** (starts at `100%`).
