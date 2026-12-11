@@ -12,11 +12,11 @@ Drift is already installed and open.
 
 On first launch (or when you start a **new project**), Drift asks you to
 **Choose your video layout**. Pick a platform template — YouTube, Instagram,
-TikTok, and more — and a quality (**4K**, **1080p**, or **720p**), then click
+TikTok, and more — and a quality (**4K**, **1440p**, **1080p**, or **720p**), then click
 **Continue**.
 
-Choose **Decide later** to keep the default size; you can change it anytime in
-[Settings](./settings).
+Choose **Decide later** to keep the default size; you can change it anytime from
+**Video → Size, aspect & frame rate…**.
 
 ![Choose your video layout dialog](./assets/layout-chooser.avif)
 
@@ -51,9 +51,9 @@ More detail: [Timeline](./timeline).
 
 Select a clip and use the **Properties** panel on the right:
 
-- **Position & size** — place, scale, rotate, flip.
-- **Effects** — browse GPU effects from the **Effects** assets tab, or apply from Properties.
-- **Speed & Fade** — change speed, reverse, fade in/out.
+- **Transform** — Position, Scale, Rotation, and Flip.
+- **Effects** — browse GPU effects from the **Effects** assets tab, or open **Effects** in Properties.
+- **Speed** — change speed and reverse. **Fade in** and **Fade out** are on the **Animation** tab.
 - **Text / Stickers / Shapes** — add overlays from their assets tabs.
 
 ![Effects browser in the assets panel](./assets/properties-transform.avif)
