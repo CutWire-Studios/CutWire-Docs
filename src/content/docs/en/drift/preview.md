@@ -35,7 +35,7 @@ When any visual clip (video, image, text, sticker, 3D model) is selected, intera
 - **Center Pivot Point**: Drag the anchor point to rotate or scale from corners or edges rather than center.
 
 ### 3D Gizmo Tools
-When working in 3D or with `.gltf`/`.obj` models, activate Drift's 3D axis gizmo:
+When working in the 3D view or with a `.glb` model, the 3D gizmo uses:
 
 | Tool | Shortcut | Behavior |
 |---|---|---|
