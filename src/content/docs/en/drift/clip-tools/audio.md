@@ -18,22 +18,11 @@ Select any audio or video clip and open **Properties ➔ Audio**:
 
 | Control | Range | Purpose |
 |---|---|---|
-| **Volume** | `0.00` to `2.00` (`+6 dB`) | Master clip gain. Double-click slider to reset to `1.00` (`0 dB`). |
-| **Pan** | `-1.0` (Left) to `+1.0` (Right) | Stereo placement in the mix. |
-| **Pitch Shift** | `-12` to `+12` semitones | Shifts pitch without altering playback speed. |
-| **Mute** | On / Off | Silences clip audio without removing it from the timeline. |
+| **Volume** | `0` to `2` | Clip gain. The row can be keyframed. |
+| **Pan** | `-1` to `+1` | Readout is **L**, **C**, or **R**. Negative is left. |
 
-### Timeline Volume Rubberband
-Every audio clip on the timeline displays a thin volume line:
-- Drag the line vertically to change volume quickly.
-- `Ctrl+Click` (or double-click) the line to add **volume keyframe dots**.
-- Drag keyframe dots to create custom volume ramps (e.g. ducking music down during speech, or swelling up during transitions).
-
-### Custom Fade Shapes
-In the **Fade Curve** window, customize audio fade-ins and fade-outs:
-- **Linear**: Constant volume drop.
-- **S-Curve (Smooth)**: Natural perceptual transition that avoids sudden volume drops.
-- **Exponential**: Fast initial dip followed by a gentle tail.
+### Fades
+**Fade in** and **Fade out** are on the **Animation** tab. The curve window is titled **Fade in curve** or **Fade out curve**. Its shapes include **Linear**, **Smooth**, **Natural**, and **Ease Out**.
 
 ---
 
@@ -44,7 +33,7 @@ Eliminate background fan noise, air conditioner hum, traffic, and room reflectio
 1. Select your dialogue clip and scroll to **Remove Noise** in the Audio Inspector.
 2. If not already installed, Drift prompts you to download the DeepFilterNet ONNX neural model.
 3. Click **Remove noise**.
-4. Drift isolates human vocal formants and suppresses ambient noise across the entire clip. The clean result replaces the noisy audio non-destructively, preserving your source file.
+4. Confirm to process the whole clip. Drift adds a new audio clip on a track above, named with **(denoised)**. The original clip stays.
 
 ---
 
@@ -66,32 +55,26 @@ Record live studio narration directly into your project:
 Switch to **Audio** (`Alt+4`) to open the mixer beside the preview. The layout is on [Audio](../workspaces/audio).
 
 - **Per-Track Faders**: Individual vertical motorized-style faders for every video and audio track on your timeline.
-- **Mute (`M`) & Solo (`S`)**: Isolate a single track to diagnose clicks or balance dialogue against music.
+- **Mute** and **Solo** (`S`): Mute a track, or solo it, from the track header or the mixer.
 - **Pan Knobs**: Place instruments or sound effects in the stereo field.
 - **Master Bus**: Master output fader controlling overall project gain.
 
-### BS.1770 K-Weighted Broadcast Loudness Meter
-Streaming platforms (YouTube, Spotify, Apple Podcasts, Netflix) enforce strict loudness standards. Drift's Master Bus features a real-time ITU-R BS.1770 K-weighted loudness meter:
-
-| Metric | Target Standard | Purpose |
-|---|---|---|
-| **Integrated LUFS** | **-14 LUFS** (YouTube/Web) / **-23 LUFS** (EBU R128) | Average perceived loudness across the entire project duration. |
-| **Short-Term LUFS** | -18 to -12 LUFS | Dynamic loudness measured over a rolling 3-second window. |
-| **True Peak (dBTP)** | Maximum **-1.0 dBTP** | Inter-sample peaks; guarantees audio will not distort when platforms transcode to lossy MP3/AAC. |
+### Loudness
+The Audio mixer can measure loudness. The readout is **Loudness: … LUFS, true peak … dBTP**. The measurement follows BS.1770. In Source Lab, normalize targets include **-14 LUFS (streaming)**, **-16 LUFS**, and **-23 LUFS (broadcast)**.
 
 ---
 
 ## Audio DSP Effects Suite
 
-Under **Properties ➔ Audio FX** (`adj:audioEffects`), chain studio audio processors:
+Under **Properties → Audio FX**, chain audio processors:
 
 ### Utility & Dynamics
-- **Utility EQ**: 10-band Graphic and Parametric Equalizer. High-pass filter (cut below 80 Hz) and high-shelf boost (air at 10 kHz).
-- **Utility Compressor**: Smooths out volume spikes (`Threshold`, `Ratio`, `Attack`, `Release`, `Makeup Gain`).
-- **Utility De-Esser**: Tames piercing "S" and "T" vocal sibilance.
-- **Utility Noise Gate**: Silences room noise during pauses between speech.
-- **Utility Limiter**: Hard ceiling on master bus to prevent digital clipping.
-- **Utility Leveler**: Automatic speech leveling for uneven microphone distance.
+- **EQ**: **Low**, **Mid**, and **High**.
+- **Compressor**: **Threshold (dB)**, **Ratio**, **Attack (ms)**, **Release (ms)**, **Makeup Gain**.
+- **De-esser**: **Intensity**, **Max Reduction**, **Frequency**.
+- **Noise Gate**: **Threshold**, **Strength**, **Attack (ms)**, **Release (ms)**.
+- **Limiter**: **Drive** and **Ceiling**.
+- **Voice Leveler**: **Strength** and **Target Peak**.
 
 ### Space & Modulation
 - **Echo & Slapback**: Synchronized rhythmic delays.
@@ -106,4 +89,4 @@ Under **Properties ➔ Audio FX** (`adj:audioEffects`), chain studio audio proce
 
 ### Transmission & Creative Voice Changers
 - **Transmission**: Telephone, Walkie-Talkie, Megaphone, Underwater, Muffled.
-- **Voice Changers**: Robot, Alien, Deep Voice, Chipmunk, Vader, Wobble.
+- **Voice changers**: **Robot**, **Alien**, **Deep Voice**, **Chipmunk**, **Dark Lord**, **Wobble**.
