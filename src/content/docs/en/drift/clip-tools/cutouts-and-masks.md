@@ -12,6 +12,8 @@ Drift provides a complete masking and segmentation suite: geometric vector masks
 
 ![Mask tools on the selected clip](../assets/masking-panel.avif)
 
+![Remove background window](../assets/subject-cutout.avif)
+
 ---
 
 ## 1. Geometric & Vector Masks

@@ -10,6 +10,8 @@ A staple of modern YouTube thumbnails, music videos, and title sequences is the 
 
 In this tutorial, you will extract subjects using Drift's neural AI segmenters, apply brush touchups, and construct a multi-layered sandwich composite.
 
+![Remove background window](../assets/subject-cutout.avif)
+
 ```
 Layer Stack Breakdown:
 [Track 3] ➔ Cutout Subject (Background removed via AI)
