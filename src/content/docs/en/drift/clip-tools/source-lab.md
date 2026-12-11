@@ -60,9 +60,8 @@ Log usable segments from long camera takes:
 ## 4. Automated Scene Detection
 
 To break down an uninterrupted recording with multiple shots:
-1. In the **Sources Bin**, click **Detect Scenes**.
-2. Drift analyzes pixel color and motion differences between frames.
-3. Every detected cut point is marked on the trim strip and listed as an independent subclip ready for editing.
+1. In the ranges panel, click **Auto-split**.
+2. Drift detects shots and replaces the ranges with one range per shot.
 
 ---
 
