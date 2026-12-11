@@ -16,11 +16,10 @@ The center viewport displays your composition at the current playhead position. 
 
 | Control | Mode | Behavior |
 |---|---|---|
-| **Fit** | Default | Letterboxes or pillarboxes the frame so the complete canvas is visible within the panel. |
-| **Fill** | Zoomed | Scales the composition to completely fill the panel area (viewer only — does not alter export). |
-| **Middle-Drag** | Pan | Pan freely around the canvas when zoomed in. |
-| **Ctrl + Wheel** | Zoom | Smoothly zoom in and out of the viewport from 10% to 800%. |
-| **Fullscreen** | Immersive | Expands preview across your entire monitor with an auto-fading On-Screen Display (OSD) transport bar. Press `Escape` to return. |
+| **Fit and centre** | Default | Letterboxes the canvas so the whole frame is visible. The zoom chip resets the view. |
+| **Middle-drag** | Pan | Pan around the canvas when zoomed in. |
+| **Ctrl + Wheel** | Zoom | Zoom the viewport from 25% to 1200%. |
+| **Fullscreen** | Immersive | **Fullscreen preview** (`Ctrl+Shift+F`). Press `Esc` to leave. |
 
 ---
 
@@ -54,13 +53,12 @@ Hold `Shift` and click multiple clips on the preview or drag a marquee box on th
 
 Ensure your typography and critical action remain legible across TV screens and mobile UI overlays:
 
-- Press **G** (or click the **Guides** icon on the preview toolbar) to toggle guides.
-- Open the **Guides Popover** to select active overlays:
-  - **Rule of Thirds**: Standard 3×3 grid for balancing horizon lines and focal points.
-  - **Center Crosshair**: Precise alignment cross marking the exact geometric center.
-  - **Title Safe Zone (80%)**: Guarantees captions are not cut off by smart TV borders or TikTok comment trays.
-  - **Action Safe Zone (90%)**: Safe boundaries for critical visual action.
-  - **Custom Grid**: Adjustable pixel spacing for precision graphic design.
+- Press **G** (or click **Guides** on the preview) to toggle guides.
+- The guides popover lists the built-in sets:
+  - **Rule of thirds**
+  - **Center cross**
+  - **Safe margins**
+  - **9:16 frame**, **4:5 frame**, and **1:1 frame**
 
 ---
 
@@ -71,11 +69,9 @@ To keep playback smooth at 60 fps even when stacking multiple 4K video tracks an
 ### Preview Quality
 Click the **⋯ (Options)** menu on the preview OSD:
 
-- **Full (1:1)**: Composites at full project resolution (e.g. 3840×2160).
-- **Half (1/2)**: Renders at half resolution; cuts GPU workload by 75%.
-- **Quarter (1/4)**: Ideal for complex multi-track timelines with heavy blurs.
-- **1/8 (Eco)**: Ultra-lightweight proxy mode designed specifically for older laptops running integrated graphics.
-- **Auto (Recommended)**: Dynamically scales viewport resolution to match your screen window size, dropping resolution only when playback cannot maintain target frame rate.
+- **Full**: Composites exactly what an export would.
+- **Half**, **Quarter**, and **1/8 (Eco)**: Fixed fractions of the project resolution. **1/8 (Eco)** is for older laptops with integrated graphics.
+- **Auto**: Renders only as many pixels as the preview shows, and lowers that further while playback cannot keep up.
 
 > [!NOTE]
 > Lowering preview quality affects the interactive editing display only. Your final video export always renders at 100% full uncompressed quality!
@@ -86,6 +82,6 @@ Click the **⋯ (Options)** menu on the preview OSD:
 
 In the preview options menu, select how video streams are decompressed:
 
-- **Auto (Default)**: Automatically selects hardware GPU decoding for heavy 4K/60fps streams and CPU software decoding for lightweight clips.
-- **Hardware GPU**: Forces decompression on dedicated hardware silicon (NVDEC, Intel QuickSync, VA-API, VideoToolbox), freeing your CPU for effects and UI.
-- **Software (CPU)**: Uses multi-threaded FFmpeg software decoders; provides maximum compatibility for unusual codecs or variable-frame-rate phone recordings.
+- **Auto**: Hardware for high-quality 4K, software otherwise.
+- **Software**: Smoother for most clips, and uses more CPU.
+- **Hardware** entries are only the decoders that open on this machine: **NVDEC**, **Direct3D 11**, **VAAPI**, **VideoToolbox**, or **MediaCodec**. The menu labels them **Hardware** plus that name.
