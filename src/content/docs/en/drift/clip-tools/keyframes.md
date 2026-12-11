@@ -27,9 +27,9 @@ Every animatable property in Drift displays a **Diamond Icon** next to its param
 
 ---
 
-## 2. Dedicated Keyframes Workspace (`Alt+6`)
+## 2. Dedicated Keyframes Workspace (`Alt+9`)
 
-To fine-tune keyframe timing across multiple properties simultaneously, open the **Keyframes Workspace** (**Alt+6**). The lower pane displays the comprehensive Keyframe Editor with two distinct modes:
+To fine-tune keyframe timing across multiple properties simultaneously, open the **Keyframes Workspace** (**Alt+9**). The layout is on [Keyframes](../workspaces/keyframes). The lower pane displays the comprehensive Keyframe Editor with two distinct modes:
 
 ### Lanes Mode (Dope Sheet)
 - Displays horizontal property tracks underneath each clip.
@@ -39,7 +39,7 @@ To fine-tune keyframe timing across multiple properties simultaneously, open the
 - **Delete Keyframes**: Select diamonds and press **Delete**.
 
 ### Curves Mode (Bezier Graph Editor)
-Click the **Graph Curve Icon** at the top of the Keyframe panel to switch to the visual curve editor:
+Click **Curves** at the top of the Keyframes panel to switch to the visual curve editor:
 - Visualizes values as mathematical Bezier curves.
 - The horizontal axis is time; the vertical axis is parameter value.
 - Click any keyframe knot on the graph to reveal its **Tangent Handles**.
