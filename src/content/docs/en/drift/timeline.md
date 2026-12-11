@@ -34,7 +34,7 @@ You do not need to pre-create empty tracks. Dragging any media asset, sticker, o
 
 When you have a complex multi-layer scene (e.g. picture-in-picture with multiple cameras, text callouts, and background graphics) and want to animate them together:
 
-1. Right-click the track headers on the left and choose **Add Transform Layer**.
+1. Right-click a track header and choose **Add transform layer above**. On a clip, the menu item is **Add transform layer**. With several clips selected it is **Transform together** (`Ctrl+G`).
 2. A bracketed layer header appears spanning your designated tracks.
 3. Select the Transform Layer and adjust **Scale**, **Position**, or **Rotation** in the Properties panel (or use the on-screen 3D gizmo).
 4. Every track enclosed within the bracket moves, scales, and turns in unison!
@@ -45,7 +45,7 @@ When you have a complex multi-layer scene (e.g. picture-in-picture with multiple
 
 Snapping ensures edit cuts and clips line up with sample accuracy:
 
-- Click the **Magnet icon** on the timeline toolbar (or press `S` in timeline focus) to toggle snapping.
+- Click the **Magnet icon** on the timeline toolbar (or press `N`) to toggle snapping.
 - When active, dragging clip edges or moving clips causes them to magnetically click against:
   - Neighboring clip start and end points
   - The playhead position
@@ -66,9 +66,9 @@ Trimming a clip edge changes its duration, leaving a blank gap on the timeline. 
 When the **Ripple toggle** is enabled on the toolbar:
 - Dragging a clip's tail inward automatically pulls all downstream clips to the left, closing the gap immediately.
 - Deleting a clip (`Delete` or `Backspace`) closes the hole left behind.
-- **One-Touch Ripple Trim Shortcuts**:
-  - **Q (Ripple Trim Left)**: Slices the clip at the playhead, deletes the portion to the left, and pulls all subsequent clips flush to the playhead.
-  - **W (Ripple Trim Right)**: Slices the clip at the playhead, deletes the portion to the right, and pulls following clips forward.
+- **Playhead trims** (these close the gap only while ripple is on):
+  - **Q (Trim start to playhead)**: Drops everything on the selected clip before the playhead.
+  - **W (Trim end to playhead)**: Drops everything on the selected clip after the playhead.
 
 ---
 
@@ -106,9 +106,8 @@ Define an active editing span:
 
 Right-clicking any clip on the timeline displays instant shortcuts:
 
-- **Split (`S`)**: Slices the clip at the cursor.
-- **Merge (`Ctrl+M`)**: Joins adjacent slices.
-- **Separate Audio (`Ctrl+Shift+S`)**: Detaches the audio track.
-- **Link / Unlink (`Ctrl+Shift+L` / `Ctrl+Shift+U`)**: Controls A/V coupling.
-- **Freeze Frame**: Freezes the current frame for a custom duration.
-- **Copy Attributes (`Ctrl+Alt+C`)** / **Paste Attributes (`Ctrl+Shift+V`)**: Transfers effects and transforms.
+- **Split at current time** (scissors button). **S** splits the selection, or every track, at the playhead.
+- **Detach audio** (`Ctrl+Shift+S`): pulls the clip's sound onto its own track.
+- **Link** (`Ctrl+Shift+L`) / **Unlink video and audio** (`Ctrl+Shift+U`).
+- **Freeze frame**: holds the frame at the playhead.
+- **Copy effects** (`Ctrl+Alt+C`), **Paste effects** (`Ctrl+Shift+V`), and **Paste attributes…** (`Ctrl+Alt+V`).
