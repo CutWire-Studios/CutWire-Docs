@@ -19,16 +19,16 @@ At the top of the dialog, select your delivery format:
 | Mode | Format | Typical Application |
 |---|---|---|
 | **Video** | `.mp4`, `.mov`, `.mkv`, `.webm` | Full audio-video master delivery. |
-| **Audio** | `.mp3`, `.wav`, `.aac`, `.flac` | Standalone podcast, soundtrack, or audio stem export. |
+| **Audio** | AAC, Opus, MP3, AC3, FLAC | Timeline audio mix only. AAC, MP3, and AC3 use `.mp4`; Opus uses `.webm`; FLAC uses `.mkv`. |
 | **GIF** | `.gif` | High-quality looping animation for web and messaging. |
 
 ---
 
 ## Resolution, Scaling & Framerate
 
-- **Downscale**: Export at full project size, or select a downscaled delivery preset (**1080p**, **720p**, **480p**) that scales cleanly without upscaling artifacts.
-- **Frame Rate**: Match project rate (`24`, `30`, `60 fps`), or export at high frame rates (`120 fps` or higher) to pull extra intermediate frames from high-framerate source rushes for ultra-smooth slow motion.
-- **Work Area Only**: Check **Export In/Out Range Only** to render an isolated section of the timeline between In (`I`) and Out (`O`) points rather than the entire project.
+- **Downscale**: **Same as project**, or **1080p**, **720p**, or **480p**. A preset that would enlarge the picture is not offered.
+- **Frame rate**: **Same as project**, or a listed rate from **23.976 fps** through **240 fps**, including **120 fps**.
+- **Work area**: Check **Export work area only** to render between the In (`I`) and Out (`O`) points. The label includes those times.
 
 ---
 
@@ -36,10 +36,11 @@ At the top of the dialog, select your delivery format:
 
 Drift automatically queries your hardware silicon for dedicated hardware encoders:
 
-- **NVENC**: NVIDIA GeForce & RTX graphics cards (ultra-fast NVENC H.264 and HEVC).
-- **Intel QuickSync Video (QSV)**: Intel Core CPUs and Intel Arc discrete GPUs.
-- **VA-API**: Linux AMD Radeon and Intel GPUs.
-- **Apple VideoToolbox**: Hardware encoding on Apple Silicon (M1/M2/M3/M4).
+- **NVENC**: NVIDIA. Codec labels look like **H.264 (NVIDIA)**.
+- **Intel Quick Sync (QSV)**: Intel. Labels look like **H.264 (Intel)**.
+- **AMD AMF**: AMD. Labels look like **H.264 (AMD)**.
+- **VA-API**: Linux. Labels look like **H.264 (VAAPI)**.
+- **VideoToolbox**: Apple. Labels look like **H.264 (VideoToolbox)**.
 
 When active, the dialog displays: **Hardware-accelerated export: [Codec Name]**.
 
@@ -53,8 +54,8 @@ Expand **Advanced** for granular codec and bitstream configuration:
 - **H.264 / AVC**: Universal playback compatibility across every device and browser.
 - **H.265 / HEVC**: Superior compression efficiency for 4K video with 50% lower file size.
 - **AV1 (SVT-AV1)**: Open, royalty-free next-generation web video format.
-- **Apple ProRes (422 / 4444)**: Visually lossless intra-frame studio master format.
-- **VP9**: WebM container support for modern web video.
+- **ProRes** and **ProRes 4444**: **ProRes 4444** keeps an alpha plane and uses `.mov`.
+- **VP9** and **VP9 (alpha)**: WebM. **VP9 (alpha)** keeps an alpha plane.
 
 ### Rate Control Modes
 - **Constant Quality (RF / CRF)**: Allocates bits dynamically to maintain visual quality regardless of scene complexity.
@@ -65,8 +66,9 @@ Expand **Advanced** for granular codec and bitstream configuration:
 ### Audio Encoders
 - **AAC**: Universal standard for MP4 containers (`192 kbps` default).
 - **Opus**: Supreme efficiency for WebM containers.
-- **FLAC**: Lossless uncompressed 24-bit audio mastering.
-- **MP3**: Universal compatibility.
+- **FLAC**: Lossless. The container is `.mkv`.
+- **MP3**: Uses `.mp4`.
+- **AC3**: Uses `.mp4`.
 
 ---
 
@@ -74,15 +76,13 @@ Expand **Advanced** for granular codec and bitstream configuration:
 
 If you created animated lower thirds, animated subscriber stickers, or title bugs and want to export them with a transparent background:
 
-1. In project canvas settings, set the canvas background to **Transparent (Checkerboard)**.
-2. In the Export dialog, expand Advanced and choose a codec supporting alpha:
-   - **Apple ProRes 4444** (`.mov`)
-   - **WebM VP9 with Alpha** (`.webm`)
-3. Check **Keep transparent canvas**.
-4. Click **Export**. The rendered video file can be dropped over footage in any NLE with perfect transparency!
+1. Set the project background to **Transparent** under **Settings → Preview**. The preview draws a checkerboard.
+2. In the Export dialog, expand **Advanced** and choose **ProRes 4444** (`.mov`) or **VP9 (alpha)** (`.webm`).
+3. The dialog then says **Keeps a transparent canvas. Set the project background to Transparent so holes stay empty.**
+4. Click **Export**.
 
 ---
 
 ## Background Rendering
 
-Exporting runs asynchronously in the background. A non-blocking progress indicator appears in the editor header, allowing you to review other projects or monitor export time remaining.
+Exporting runs in the background. The header shows **Export in progress** with a percent. Click it to view the export.
